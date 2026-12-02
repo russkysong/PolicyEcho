@@ -1,0 +1,30 @@
+[
+  {
+    "date": "2026-09-09",
+    "title": "Gallery lenses + trust pages",
+    "items": [
+      "Added /gallery (deck, evidence walls, origin mosaic, year strip)",
+      "Surfaced Themes, Ask, Diffusion, Laws in sidebar Explore",
+      "Added /methodology, /cite, /changelog, and /feed.xml",
+      "Corpus 509 → 546 patterns; AI Basic Act Korean sources remapped to lsId=014820"
+    ]
+  },
+  {
+    "date": "2026-09-09",
+    "title": "Live-researched 2026 dyads",
+    "items": [
+      "ai-high-impact-1, ai-fria-1, ai-local-rep-1",
+      "issb-kssb-roadmap-2026",
+      "fatf-ubo-registry-1, fatf-dnfbp-aml-1",
+      "who-ihr-nia-1, eudi-mobile-rrn-1, oecd-ncp-rbc-2023"
+    ]
+  },
+  {
+    "date": "2026-07-28",
+    "title": "Prior corpus hygiene (archive)",
+    "items": [
+      "Source archive backfill and law.go.kr deep-link remaps",
+      "509-pattern verified corpus baseline"
+    ]
+  }
+]

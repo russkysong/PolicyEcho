@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b0f17"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(80,180)">
+    <circle cx="40" cy="40" r="32" fill="none" stroke="url(#g)" stroke-width="4"/>
+    <circle cx="40" cy="40" r="8" fill="#38bdf8"/>
+    <path d="M40,40 L65,20" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="65" cy="20" r="3" fill="#fbbf24"/>
+  </g>
+  <text x="160" y="240" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="72" font-weight="800">Policy<tspan fill="#38bdf8">Echo</tspan></text>
+  <text x="160" y="310" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="32" font-weight="400">Global Governance → Korean Law Echo Tracker</text>
+  <rect x="160" y="360" width="120" height="4" rx="2" fill="#38bdf8"/>
+  <text x="160" y="420" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="18" font-weight="400">104 verified echo patterns · 11+ agencies affected</text>
+</svg>

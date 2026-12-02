@@ -1,0 +1,55 @@
+{
+  "model": "Xenova/multilingual-e5-small-q8",
+  "floor": 0.83,
+  "minReal": 0.8372306325361933,
+  "maxOffTopic": 0.8120468813933448,
+  "realQueries": [
+    {
+      "q": "화폐의 디지털화가 국내에 남긴 흔적",
+      "topId": "komsco-pass-1",
+      "cosine": 0.8504938426232921
+    },
+    {
+      "q": "국외의 기준이 우리 제도에 스며든 사례를 알려줘",
+      "topId": "matrix-1",
+      "cosine": 0.8550378774268578
+    },
+    {
+      "q": "국외 규범을 참고하여 마련된 우리나라의 제도를 알려줘",
+      "topId": "outer-space-treaty-2",
+      "cosine": 0.8584480372115157
+    },
+    {
+      "q": "여러 나라의 약속이 우리 법제에 남긴 흔적",
+      "topId": "oecd-anti-bribery-1",
+      "cosine": 0.8372306325361933
+    },
+    {
+      "q": "세계적 감염병 위기에 대처하는 방식을 우리나라가 받아들인 흐름",
+      "topId": "covid-1",
+      "cosine": 0.8751801844422442
+    }
+  ],
+  "offTopicQueries": [
+    {
+      "q": "zzqqxx",
+      "topId": "who-abortion-care-medical-1",
+      "cosine": 0.8120468813933448
+    },
+    {
+      "q": "quantum lighthouse regulation",
+      "topId": "mtcr-space-1",
+      "cosine": 0.809086051232797
+    },
+    {
+      "q": "best ramen recipe in seoul",
+      "topId": "ramsar-wetlands-1",
+      "cosine": 0.7972152487449252
+    },
+    {
+      "q": "how to fix a leaky faucet",
+      "topId": "imo-marpol-1",
+      "cosine": 0.7792370952003796
+    }
+  ]
+}

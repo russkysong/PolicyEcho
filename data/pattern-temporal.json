@@ -1,0 +1,2927 @@
+{
+  "ai-1": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.06",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.22",
+    "firstKoreanMention": "AI Framework Act legislative process 2024–2025"
+  },
+  "ai-001": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.06",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.22",
+    "firstKoreanMention": "AI Framework Act legislative process 2024–2025"
+  },
+  "ai-framework-1": {
+    "globalYear": 2024,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.22",
+    "firstKoreanMention": "National Assembly passage track for 인공지능 기본법"
+  },
+  "oecd-ai-1": {
+    "globalYear": 2019,
+    "globalDateLabel": "2019.05",
+    "koreanYear": 2026,
+    "firstKoreanMention": "OECD AI Principles → domestic AI Basic Act alignment"
+  },
+  "eu-ai-office-1": {
+    "globalYear": 2024,
+    "koreanYear": 2026,
+    "firstKoreanMention": "National AI Committee / AISI design mirroring AI Office role"
+  },
+  "cbdc-1": {
+    "globalYear": 2020,
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.04",
+    "firstKoreanMention": "BOK CBDC research track before Project Hangang pilot"
+  },
+  "cbdc-001": {
+    "globalYear": 2020,
+    "koreanYear": 2025,
+    "firstKoreanMention": "BOK CBDC research track before Project Hangang pilot"
+  },
+  "covid-1": {
+    "globalYear": 2020,
+    "globalDateLabel": "2020-01-30",
+    "koreanYear": 2026,
+    "firstKoreanMention": "Article 34 of the text effective 2026-10-08; January 2020 domestic stages not established by this article"
+  },
+  "who-ihr-1": {
+    "globalYear": 2024,
+    "koreanYear": 2025,
+    "firstKoreanMention": "IHR amendment domestic implementing discussions via 감염병예방법"
+  },
+  "esg-1": {
+    "globalYear": 2015,
+    "koreanYear": 2021,
+    "firstKoreanMention": "Korea NDC and carbon-neutrality legislation pathway"
+  },
+  "esg-mandate-1": {
+    "globalYear": 2023,
+    "koreanYear": 2024,
+    "firstKoreanMention": "FSS / KRX ISSB-aligned disclosure roadmap"
+  },
+  "esg-002": {
+    "globalYear": 2020,
+    "koreanYear": 2021,
+    "firstKoreanMention": "K-Taxonomy green classification guidance"
+  },
+  "esg-003": {
+    "globalYear": 2022,
+    "koreanYear": 2024,
+    "firstKoreanMention": "CSRD-style corporate sustainability reporting discussion"
+  },
+  "unfccc-ndc-1": {
+    "globalYear": 2015,
+    "globalDateLabel": "2015.12",
+    "koreanYear": 2021,
+    "firstKoreanMention": "Carbon Neutrality Framework Act pathway after Paris NDC cycle"
+  },
+  "climate-001": {
+    "globalYear": 2017,
+    "koreanYear": 2021,
+    "firstKoreanMention": "BOK / FSS climate risk integration after NGFS membership"
+  },
+  "climate-002": {
+    "globalYear": 2020,
+    "koreanYear": 2022,
+    "firstKoreanMention": "Climate stress-testing pilots in banking supervision"
+  },
+  "basel-climate-1": {
+    "globalYear": 2022,
+    "koreanYear": 2024,
+    "firstKoreanMention": "FSS climate risk supervisory expectations for banks"
+  },
+  "basel-banking-1": {
+    "globalYear": 2010,
+    "koreanYear": 2013,
+    "firstKoreanMention": "Banking Act / supervisory regs Basel III phase-in"
+  },
+  "basel-banking-001": {
+    "globalYear": 2010,
+    "koreanYear": 2013,
+    "firstKoreanMention": "Banking Act / supervisory regs Basel III phase-in"
+  },
+  "fatf-001": {
+    "globalYear": 2012,
+    "koreanYear": 2021,
+    "firstKoreanMention": "Specific Financial Information Act amendments for VASP / Travel Rule"
+  },
+  "fatf-crypto-1": {
+    "globalYear": 2019,
+    "koreanYear": 2021,
+    "firstKoreanMention": "VASP registration and Travel Rule under 특정금융정보법"
+  },
+  "fatf-crypto-001": {
+    "globalYear": 2019,
+    "koreanYear": 2021,
+    "firstKoreanMention": "VASP registration and Travel Rule under 특정금융정보법"
+  },
+  "csddd-001": {
+    "globalYear": 2024,
+    "koreanYear": 2025,
+    "firstKoreanMention": "MOTIE / supply-chain due diligence policy discussion"
+  },
+  "eu-csddd-korea-1": {
+    "globalYear": 2024,
+    "koreanYear": 2025,
+    "firstKoreanMention": "Supply-chain due diligence bill / policy track"
+  },
+  "oecd-mli-1": {
+    "globalYear": 2016,
+    "koreanYear": 2020,
+    "firstKoreanMention": "Korea MLI deposit and tax-treaty network updates"
+  },
+  "oecd-beps-1": {
+    "globalYear": 2021,
+    "koreanYear": 2022,
+    "koreanDateLabel": "2022.12",
+    "firstKoreanMention": "International Tax Coordination Act Pillar Two amendments"
+  },
+  "oecd-beps-001": {
+    "globalYear": 2021,
+    "koreanYear": 2022,
+    "firstKoreanMention": "International Tax Coordination Act Pillar Two amendments"
+  },
+  "oecd-crs-1": {
+    "globalYear": 2014,
+    "koreanYear": 2017,
+    "firstKoreanMention": "AEOI / AXIS automatic exchange under CRS"
+  },
+  "oecd-crs-001": {
+    "globalYear": 2014,
+    "koreanYear": 2017,
+    "firstKoreanMention": "AEOI / AXIS automatic exchange under CRS"
+  },
+  "pillar-one-1": {
+    "globalYear": 2021,
+    "koreanYear": 2024,
+    "firstKoreanMention": "MOEF digital tax / Amount A consultation track"
+  },
+  "crypto-tax-1": {
+    "globalYear": 2022,
+    "koreanYear": 2025,
+    "firstKoreanMention": "CARF-aligned crypto-asset reporting discussion"
+  },
+  "digitalid-1": {
+    "globalYear": 2016,
+    "koreanYear": 2022,
+    "firstKoreanMention": "Mobile ID / digital government ID rollout"
+  },
+  "deepfake-1": {
+    "globalYear": 2024,
+    "koreanYear": 2024,
+    "firstKoreanMention": "2024 deepfake criminal and labeling track"
+  },
+  "paris-agreement-1": {
+    "globalYear": 2015,
+    "koreanYear": 2021,
+    "firstKoreanMention": "Carbon Neutrality Framework Act pathway"
+  },
+  "codex-food-1": {
+    "globalYear": 1963,
+    "koreanYear": 2009,
+    "firstKoreanMention": "Codex standards referenced in 식품위생법 criteria setting"
+  },
+  "wipo-copyright-1": {
+    "globalYear": 1996,
+    "koreanYear": 2003,
+    "firstKoreanMention": "WCT/WPPT domestic transposition into 저작권법"
+  },
+  "imo-sulphur-001": {
+    "globalYear": 2020,
+    "globalDateLabel": "2020.01.01",
+    "koreanYear": 2019,
+    "firstKoreanMention": "Marine Environment Management Act sulphur fuel rules ahead of global cap"
+  },
+  "imo-ghg-shipping-1": {
+    "globalYear": 2023,
+    "koreanYear": 2022,
+    "firstKoreanMention": "EEXI/CII inserted into 해양환경관리법 before full IMO 2023 strategy cycle"
+  },
+  "who-fctc-001": {
+    "globalYear": 2003,
+    "koreanYear": 2015,
+    "firstKoreanMention": "National Health Promotion Act pictorial warnings / smoke-free expansions"
+  },
+  "un-crc-1": {
+    "globalYear": 1989,
+    "koreanYear": 1991,
+    "firstKoreanMention": "CRC ratification then Child Welfare Act explicit citation"
+  },
+  "cedaw-gender-1": {
+    "globalYear": 1979,
+    "koreanYear": 1984,
+    "firstKoreanMention": "CEDAW ratification → Framework Act on Gender Equality monitoring duties"
+  },
+  "pisa-education-1": {
+    "globalYear": 2000,
+    "koreanYear": 2001,
+    "firstKoreanMention": "First PISA results used in domestic education reform discourse"
+  },
+  "space-kasa-1": {
+    "globalYear": 1967,
+    "koreanYear": 2005,
+    "firstKoreanMention": "Space Development Promotion Act institutional track; later KASA"
+  },
+  "nato-cyber-1": {
+    "globalYear": 2016,
+    "koreanYear": 2022,
+    "firstKoreanMention": "CCDCOE partnership / cyber defence cooperation with NATO partners"
+  },
+  "detention-1": {
+    "globalYear": 2018,
+    "koreanYear": 2025
+  },
+  "pandemic-sim-1": {
+    "globalYear": 2026,
+    "globalDateLabel": "2026.02",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02"
+  },
+  "esg-finance-1": {
+    "globalYear": 2020,
+    "koreanYear": 2020
+  },
+  "healthcare-1": {
+    "koreanYear": 2020,
+    "globalYear": 1989
+  },
+  "soft-power-1": {
+    "globalYear": 2000,
+    "koreanYear": 2020
+  },
+  "cbdc-stablecoin-1": {
+    "globalYear": 2024,
+    "koreanYear": 2026
+  },
+  "state-planning-1": {
+    "globalYear": 2021,
+    "globalDateLabel": "2021.09.16",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제4조"
+  },
+  "matrix-1": {
+    "firstKoreanMention": "South Korea"
+  },
+  "digital-id-2": {
+    "globalYear": 2025,
+    "koreanYear": 2025
+  },
+  "cbam-1": {
+    "globalYear": 2026,
+    "globalDateLabel": "2026.01",
+    "koreanYear": 2026
+  },
+  "komsco-pass-1": {
+    "firstKoreanMention": "함께 하겠습니다"
+  },
+  "nk-provocation-1": {
+    "globalYear": 2006,
+    "koreanYear": 2006
+  },
+  "judicial-pressure-1": {
+    "globalYear": 2017,
+    "koreanYear": 2017
+  },
+  "nk-semiconductor-1": {
+    "globalYear": 2026,
+    "globalDateLabel": "2026.04.07",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제6조"
+  },
+  "nuclear-oscillation-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.19",
+    "firstKoreanMention": "제33조"
+  },
+  "media-pressure-1": {
+    "globalYear": 2006,
+    "globalDateLabel": "2006.10.07",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.04.21",
+    "firstKoreanMention": "제3조"
+  },
+  "gender-policy-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.11",
+    "firstKoreanMention": "제4조"
+  },
+  "cybersecurity-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02"
+  },
+  "ai-002": {
+    "globalYear": 2025,
+    "globalDateLabel": "2025.01",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01"
+  },
+  "platform-001": {
+    "koreanYear": 2026
+  },
+  "dma-platform-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제13조"
+  },
+  "ira-battery-1": {
+    "globalYear": 2022,
+    "globalDateLabel": "2022.08.16",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.06.02",
+    "firstKoreanMention": "제7조"
+  },
+  "ilo-labor-1": {
+    "globalYear": 1919,
+    "globalDateLabel": "1919",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제3조"
+  },
+  "fctc-tobacco-1": {
+    "globalYear": 2005,
+    "koreanYear": 2015
+  },
+  "eudr-deforestation-1": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.05.31",
+    "koreanYear": 2024,
+    "koreanDateLabel": "2024.07.24",
+    "firstKoreanMention": "Act 20086 articles 19-2 and 19-3"
+  },
+  "eu-battery-reg-1": {
+    "globalYear": 2025,
+    "globalDateLabel": "2025.08.18",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "제6조"
+  },
+  "chips-subsidy-1": {
+    "globalYear": 2022,
+    "koreanYear": 2026
+  },
+  "export-control-1": {
+    "globalYear": 2026,
+    "globalDateLabel": "2026.04.07",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제11조"
+  },
+  "quantum-nist-1": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제42조"
+  },
+  "platform-worker-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.18",
+    "firstKoreanMention": "제12조"
+  },
+  "defense-nato-1": {
+    "globalYear": 2023,
+    "koreanYear": 2025
+  },
+  "defense-rdp-1": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.09.13",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제7조"
+  },
+  "agriculture-sps-1": {
+    "globalYear": 2022,
+    "koreanYear": 2025
+  },
+  "agriculture-gmo-1": {
+    "globalYear": 2000,
+    "globalDateLabel": "2000.01.29",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.01"
+  },
+  "maritime-recycling-1": {
+    "globalYear": 2024,
+    "koreanYear": 2025
+  },
+  "aviation-icao-1": {
+    "globalYear": 2000,
+    "koreanYear": 2025
+  },
+  "competition-pcpa-1": {
+    "globalYear": 2023,
+    "koreanYear": 2025
+  },
+  "childcare-ecec-1": {
+    "globalYear": 2022,
+    "koreanYear": 2027
+  },
+  "health-alcohol-1": {
+    "globalYear": 2025,
+    "koreanYear": 2026
+  },
+  "energy-hydrogen-1": {
+    "globalYear": 2019,
+    "koreanYear": 2025
+  },
+  "consumer-safety-1": {
+    "globalYear": 2010,
+    "koreanYear": 2024
+  },
+  "pharma-digital-1": {
+    "globalYear": 2025,
+    "koreanYear": 2026
+  },
+  "automotive-cyber-1": {
+    "globalYear": 2024,
+    "koreanYear": 2027
+  },
+  "water-who-1": {
+    "globalYear": 2020,
+    "koreanYear": 2025
+  },
+  "labor-ei-1": {
+    "globalYear": 2002,
+    "globalDateLabel": "2002.07.25",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.18",
+    "firstKoreanMention": "제1조"
+  },
+  "unesco-heritage-1": {
+    "globalYear": 2020,
+    "koreanYear": 2026
+  },
+  "who-mental-health-1": {
+    "globalYear": 2023,
+    "koreanYear": 2025
+  },
+  "imf-fiscal-1": {
+    "globalYear": 2025,
+    "globalDateLabel": "2025.02.05",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.11",
+    "firstKoreanMention": "제3조"
+  },
+  "unesco-sdg4-1": {
+    "globalYear": 2022,
+    "koreanYear": 2028
+  },
+  "iaea-nuclear-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.19",
+    "firstKoreanMention": "제97조"
+  },
+  "icao-corsia-1": {
+    "globalYear": 2021,
+    "globalDateLabel": "2021–2030",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.17",
+    "firstKoreanMention": "제12조"
+  },
+  "imo-sulphur-1": {
+    "globalYear": 2019,
+    "koreanYear": 2021
+  },
+  "ilo-forced-labor-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "globalYear": 1932,
+    "globalDateLabel": "1932.05.01"
+  },
+  "eu-digital-1": {
+    "koreanYear": 2026
+  },
+  "imdrf-medical-1": {
+    "globalYear": 2024,
+    "koreanYear": 2025
+  },
+  "who-fctc-1": {
+    "globalYear": 2012,
+    "koreanYear": 2025
+  },
+  "fsb-macroprudential-1": {
+    "globalYear": 2026,
+    "globalDateLabel": "2026.08.10",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.01",
+    "firstKoreanMention": "제3조"
+  },
+  "wco-safe-1": {
+    "globalYear": 2004,
+    "koreanYear": 2025
+  },
+  "cpmi-iosco-1": {
+    "globalYear": 2012,
+    "globalDateLabel": "2012.04.16",
+    "koreanYear": 2026
+  },
+  "mtcr-space-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.15",
+    "firstKoreanMention": "제2조"
+  },
+  "iais-insurance-1": {
+    "globalYear": 2024,
+    "koreanYear": 2025
+  },
+  "eu-cra-1": {
+    "globalYear": 2024,
+    "koreanYear": 2029
+  },
+  "eu-nzia-1": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.06.13",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08"
+  },
+  "unesco-ai-ethics-1": {
+    "globalYear": 2021,
+    "koreanYear": 2025
+  },
+  "ilo-c190-1": {
+    "globalYear": 2019,
+    "koreanYear": 2026
+  },
+  "brazil-kr-info-offence-1": {
+    "globalYear": 2023,
+    "koreanYear": 2025
+  },
+  "eu-ai-liability-1": {
+    "koreanYear": 2018,
+    "koreanDateLabel": "2018.04.19",
+    "firstKoreanMention": "제6조"
+  },
+  "who-pandemic-agreement-1": {
+    "globalYear": 2025,
+    "globalDateLabel": "2025.05.20",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08"
+  },
+  "un-sdg-ksdg-1": {
+    "globalYear": 2015,
+    "koreanYear": 2022
+  },
+  "eu-korea-framework-1": {
+    "firstKoreanMention": "외교부 누리집"
+  },
+  "foreign-ngo-civil-society-1": {
+    "globalYear": 2014,
+    "globalDateLabel": "2014.12",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.22",
+    "firstKoreanMention": "제16조의2"
+  },
+  "who-infodemic-1": {
+    "globalYear": 2020,
+    "koreanYear": 2026
+  },
+  "oecd-civic-space-1": {
+    "globalYear": 2026,
+    "globalDateLabel": "2026.06",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.22",
+    "firstKoreanMention": "제17조"
+  },
+  "eu-reach-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제51조"
+  },
+  "uncac-anti-corruption-1": {
+    "globalYear": 2003,
+    "globalDateLabel": "2003.10.31",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02"
+  },
+  "bbnj-high-seas-1": {
+    "globalYear": 2023,
+    "koreanYear": 2025
+  },
+  "cbd-biodiversity-1": {
+    "globalYear": 1992,
+    "koreanYear": 2023
+  },
+  "cptpp-accession-1": {
+    "globalYear": 2018,
+    "koreanYear": 2026
+  },
+  "crpd-disability-1": {
+    "globalYear": 2006,
+    "koreanYear": 2008
+  },
+  "eu-kets-1": {
+    "globalYear": 2003,
+    "globalDateLabel": "2003.10.13",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.04.29",
+    "firstKoreanMention": "Act 21071 articles 12, 23, and 24"
+  },
+  "psd2-mydata-1": {
+    "globalYear": 2015,
+    "globalDateLabel": "2015.11.25",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.11",
+    "firstKoreanMention": "Act 21445 article 33-2, added 4 February 2020"
+  },
+  "weee-rohs-1": {
+    "globalYear": 2012,
+    "globalDateLabel": "2012.07.04",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.03.17",
+    "firstKoreanMention": "Act 21470 articles 9 and 15"
+  },
+  "icrp-radiation-1": {
+    "globalYear": 2007,
+    "globalDateLabel": "2007",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.19",
+    "firstKoreanMention": "원자력안전법 제91조 방사선장해방지"
+  },
+  "ilo-osh-1": {
+    "globalYear": 1981,
+    "koreanYear": 2022
+  },
+  "imo-ballast-1": {
+    "globalYear": 2004,
+    "globalDateLabel": "2004.02.13",
+    "koreanYear": 2026
+  },
+  "imo-polar-code-1": {
+    "globalYear": 2017,
+    "koreanYear": 2021
+  },
+  "mifid-fcpa-1": {
+    "globalYear": 2014,
+    "globalDateLabel": "2014.05.15",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "Act 21065 article 17"
+  },
+  "oecd-anti-bribery-1": {
+    "globalYear": 2018,
+    "globalDateLabel": "2018.12.13",
+    "koreanYear": 2022,
+    "koreanDateLabel": "2022.01.09",
+    "firstKoreanMention": "제3조"
+  },
+  "oecd-corp-gov-1": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.06.08",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.10"
+  },
+  "oecd-ltc-1": {
+    "globalYear": 2011,
+    "koreanYear": 2024
+  },
+  "oecd-mne-1": {
+    "globalYear": 2023,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제3조"
+  },
+  "stockholm-pops-1": {
+    "globalYear": 2001,
+    "koreanYear": 2007
+  },
+  "un-plastics-1": {
+    "globalYear": 2026,
+    "globalDateLabel": "2026.02.07",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.08.20",
+    "firstKoreanMention": "제14조"
+  },
+  "ungp-bhr-1": {
+    "globalYear": 2011,
+    "globalDateLabel": "2011.06.16",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02"
+  },
+  "who-air-quality-1": {
+    "globalYear": 2021,
+    "koreanYear": 2026
+  },
+  "who-palliative-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제15조"
+  },
+  "wto-gpa-1": {
+    "globalYear": 1994,
+    "koreanYear": 2016
+  },
+  "basel-hazardous-waste-1": {
+    "globalYear": 1989,
+    "koreanYear": 1994
+  },
+  "budapest-cybercrime-1": {
+    "globalYear": 2001,
+    "globalDateLabel": "2001.11.23",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02"
+  },
+  "cat-opcat-torture-1": {
+    "koreanYear": 2026
+  },
+  "cites-wildlife-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.12",
+    "globalYear": 1993,
+    "globalDateLabel": "1993.10.07"
+  },
+  "fao-psma-iuu-1": {
+    "globalYear": 2009,
+    "koreanYear": 2026
+  },
+  "hague-apostille-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.03.17",
+    "firstKoreanMention": "제2조"
+  },
+  "hague-child-abduction-1": {
+    "koreanYear": 2013,
+    "globalYear": 1980
+  },
+  "iais-insurance-ics-1": {
+    "globalYear": 2024,
+    "koreanYear": 2025
+  },
+  "icao-aviation-safety-1": {
+    "globalYear": 2013,
+    "globalDateLabel": "2013.02.25",
+    "koreanYear": 2026
+  },
+  "marrakesh-wipo-1": {
+    "globalYear": 2013,
+    "koreanYear": 2024
+  },
+  "minamata-mercury-1": {
+    "globalYear": 2013,
+    "koreanYear": 2020,
+    "koreanDateLabel": "2020.02.20"
+  },
+  "oecd-crs-aeoi-1": {
+    "globalYear": 2014,
+    "globalDateLabel": "2014.07.15",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제12조"
+  },
+  "oecd-pillar-two-1": {
+    "globalYear": 2021,
+    "globalDateLabel": "2021.12.20",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02"
+  },
+  "outer-space-treaty-1": {
+    "koreanYear": 2005,
+    "globalYear": 1967
+  },
+  "ramsar-wetlands-1": {
+    "globalYear": 1997,
+    "globalDateLabel": "1997.07.28",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.01",
+    "firstKoreanMention": "제8조"
+  },
+  "sendai-drr-1": {
+    "globalYear": 2015,
+    "koreanYear": 2029
+  },
+  "uncitral-insolvency-1": {
+    "globalYear": 1997,
+    "koreanYear": 2026
+  },
+  "untoc-palermo-1": {
+    "globalYear": 2000,
+    "globalDateLabel": "2000",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제14조"
+  },
+  "upov-plant-variety-1": {
+    "globalYear": 2001,
+    "koreanYear": 2013
+  },
+  "arms-trade-treaty-1": {
+    "globalYear": 2013,
+    "globalDateLabel": "2013.04.02",
+    "koreanYear": 2026
+  },
+  "chemical-weapons-cwc-1": {
+    "globalYear": 1992,
+    "koreanYear": 2025
+  },
+  "refugee-convention-1": {
+    "koreanYear": 2016,
+    "globalYear": 1951
+  },
+  "who-amr-1": {
+    "koreanYear": 2026
+  },
+  "who-patient-safety-1": {
+    "globalYear": 2021,
+    "koreanYear": 2025
+  },
+  "who-digital-health-1": {
+    "globalYear": 2021,
+    "koreanYear": 2026
+  },
+  "who-immunization-1": {
+    "globalYear": 2020,
+    "koreanYear": 2030
+  },
+  "who-diabetes-1": {
+    "globalYear": 2021,
+    "globalDateLabel": "2021",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.04.30",
+    "firstKoreanMention": "제4조의2"
+  },
+  "who-tb-1": {
+    "globalYear": 2014,
+    "koreanYear": 2027
+  },
+  "who-hepatitis-1": {
+    "globalYear": 2022,
+    "koreanYear": 2026
+  },
+  "who-rehab-1": {
+    "globalYear": 2017,
+    "koreanYear": 2025
+  },
+  "who-cervical-cancer-1": {
+    "globalYear": 2020,
+    "koreanYear": 2026
+  },
+  "who-abortion-care-medical-1": {
+    "globalYear": 2022,
+    "globalDateLabel": "2022.03.08",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.16",
+    "firstKoreanMention": "2024.09.26 NHRCK release (decision 2024.09.25; earliest Korean source in this record)"
+  },
+  "who-ncd-1": {
+    "globalYear": 2013,
+    "koreanYear": 2026
+  },
+  "issb-sustainability-1": {
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.04.01",
+    "firstKoreanMention": "제18조"
+  },
+  "bis-agora-1": {
+    "globalYear": 2026,
+    "koreanYear": 2026
+  },
+  "fsb-crypto-1": {
+    "globalYear": 2023,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제8조"
+  },
+  "bis-basel3-endgame-1": {
+    "globalYear": 2017,
+    "koreanYear": 2026
+  },
+  "wb-bready-1": {
+    "globalYear": 2025,
+    "globalDateLabel": "2025",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제2조"
+  },
+  "fsb-climate-risk-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제8조"
+  },
+  "bis-innovation-hub-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제28조"
+  },
+  "bis-blueprint-1": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.06.25",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02"
+  },
+  "wb-financial-inclusion-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제3조"
+  },
+  "eu-dac6-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제57조"
+  },
+  "unfccc-article6-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.04.29",
+    "firstKoreanMention": "제27조"
+  },
+  "unfccc-global-stocktake-1": {
+    "globalYear": 2023,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제80조"
+  },
+  "unfccc-just-transition-1": {
+    "globalYear": 2018,
+    "koreanYear": 2024
+  },
+  "unfccc-adaptation-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제40조"
+  },
+  "unfccc-climate-finance-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제1조"
+  },
+  "unfccc-tech-mechanism-1": {
+    "globalYear": 2026,
+    "globalDateLabel": "2026.01.27",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.26",
+    "firstKoreanMention": "제1조"
+  },
+  "unfccc-gender-action-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.11",
+    "firstKoreanMention": "제1조"
+  },
+  "cbd-nagoya-abs-1": {
+    "globalYear": 2010,
+    "globalDateLabel": "2010.10.29",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.01"
+  },
+  "cbd-cartagena-biosafety-1": {
+    "globalYear": 2000,
+    "koreanYear": 2024
+  },
+  "unclos-marine-env-1": {
+    "koreanYear": 2007,
+    "globalYear": 1982
+  },
+  "basel-waste-management-1": {
+    "koreanYear": 2024,
+    "globalYear": 1989
+  },
+  "basel-plastic-waste-1": {
+    "globalYear": 2019,
+    "globalDateLabel": "2019.05",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "제43조"
+  },
+  "basel-ewaste-1": {
+    "koreanYear": 2026
+  },
+  "stockholm-pops-management-1": {
+    "globalYear": 2001,
+    "koreanYear": 2024
+  },
+  "stockholm-pfas-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제8조"
+  },
+  "rotterdam-pic-1": {
+    "globalYear": 1998,
+    "koreanYear": 2026
+  },
+  "minamata-mercury-products-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.12",
+    "firstKoreanMention": "제21조"
+  },
+  "saicm-chemicals-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.12",
+    "firstKoreanMention": "제5조"
+  },
+  "ilo-asbestos-1": {
+    "koreanYear": 2011,
+    "globalYear": 1986
+  },
+  "imo-ballast-water-1": {
+    "globalYear": 2004,
+    "koreanYear": 2024
+  },
+  "imo-polar-code-2": {
+    "globalYear": 2014,
+    "koreanYear": 2024
+  },
+  "imo-marpol-1": {
+    "koreanYear": 2024,
+    "globalYear": 1973
+  },
+  "imo-sulphur-2020-1": {
+    "globalYear": 2016,
+    "koreanYear": 2024
+  },
+  "imo-anti-fouling-1": {
+    "globalYear": 2001,
+    "globalDateLabel": "2001.10.05",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.08.28",
+    "firstKoreanMention": "해양환경관리법 제40조 유해방오도료"
+  },
+  "icao-noise-1": {
+    "koreanYear": 2010,
+    "globalYear": 1971
+  },
+  "icao-ltag-1": {
+    "globalYear": 2022,
+    "koreanYear": 2024
+  },
+  "icao-saf-1": {
+    "globalYear": 2022,
+    "koreanYear": 2024
+  },
+  "icao-security-1": {
+    "koreanYear": 2026
+  },
+  "un-sdg7-energy-1": {
+    "globalYear": 2015,
+    "koreanYear": 2024
+  },
+  "un-energy-compacts-1": {
+    "globalYear": 2021,
+    "koreanYear": 2024
+  },
+  "ipcc-mitigation-1": {
+    "globalYear": 2022,
+    "koreanYear": 2024
+  },
+  "unfccc-renewable-1": {
+    "globalYear": 2023,
+    "koreanYear": 2024
+  },
+  "un-energy-hydrogen-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.18",
+    "firstKoreanMention": "제3조"
+  },
+  "unfccc-energy-1": {
+    "globalYear": 2023,
+    "koreanYear": 2026
+  },
+  "ipcc-ar6-energy-1": {
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.01",
+    "firstKoreanMention": "제3조"
+  },
+  "iea-nuclear-renewables-1": {
+    "globalYear": 2025,
+    "koreanYear": 2025
+  },
+  "iea-smr-demonstration-1": {
+    "globalYear": 1973,
+    "globalDateLabel": "1973",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제24조"
+  },
+  "irena-renewable-energy-1": {
+    "globalYear": 2014,
+    "koreanYear": 2020
+  },
+  "itu-ict-development-1": {
+    "globalYear": 2025,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.04.21",
+    "firstKoreanMention": "제26조"
+  },
+  "itu-cybersecurity-1": {
+    "koreanYear": 2024,
+    "koreanDateLabel": "2024.07.10",
+    "firstKoreanMention": "제3조"
+  },
+  "wipo-digital-copyright-1": {
+    "globalYear": 1996,
+    "koreanYear": 2025
+  },
+  "un-cybercrime-treaty-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제49조"
+  },
+  "itu-5g-standards-1": {
+    "globalYear": 2024,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제18조의4"
+  },
+  "unesco-ai-education-1": {
+    "globalYear": 2021,
+    "koreanYear": 2025
+  },
+  "oecd-digital-government-1": {
+    "globalYear": 2014,
+    "koreanYear": 2025
+  },
+  "wto-trade-facilitation-1": {
+    "globalYear": 2017,
+    "koreanYear": 2020
+  },
+  "wto-sps-agreement-1": {
+    "globalYear": 1995,
+    "koreanYear": 2025
+  },
+  "wto-tbt-agreement-1": {
+    "globalYear": 1995,
+    "koreanYear": 2025
+  },
+  "wto-scm-agreement-1": {
+    "globalYear": 1995,
+    "koreanYear": 2025
+  },
+  "wco-harmonized-system-1": {
+    "koreanYear": 2022,
+    "globalYear": 1988
+  },
+  "uncitral-cisg-1": {
+    "globalYear": 1980,
+    "globalDateLabel": "1980.04.11",
+    "koreanYear": 2022
+  },
+  "wco-kyoto-convention-1": {
+    "globalYear": 1999,
+    "koreanYear": 2025
+  },
+  "uncitral-arbitration-1": {
+    "globalYear": 2006,
+    "globalDateLabel": "2006.07.07",
+    "koreanYear": 2025
+  },
+  "iaea-safeguards-1": {
+    "koreanYear": 2004,
+    "globalYear": 1975
+  },
+  "iaea-nuclear-security-1": {
+    "globalYear": 2005,
+    "koreanYear": 2023
+  },
+  "mtcr-export-control-1": {
+    "koreanYear": 2026
+  },
+  "iaea-nuclear-liability-1": {
+    "koreanYear": 2025,
+    "globalYear": 1963
+  },
+  "ilo-core-conventions-1": {
+    "globalYear": 1998,
+    "koreanYear": 2025
+  },
+  "ilo-working-hours-1": {
+    "koreanYear": 2025
+  },
+  "ilo-occupational-safety-1": {
+    "koreanYear": 2025,
+    "globalYear": 1981
+  },
+  "ilo-minimum-wage-1": {
+    "koreanYear": 2025,
+    "globalYear": 1970
+  },
+  "ilo-seafarers-1": {
+    "globalYear": 2006,
+    "koreanYear": 2025
+  },
+  "oecd-pension-1": {
+    "koreanYear": 2025
+  },
+  "oecd-childcare-1": {
+    "koreanYear": 2025
+  },
+  "unhcr-refugee-convention-1": {
+    "koreanYear": 2025,
+    "globalYear": 1951
+  },
+  "ilo-gender-equality-1": {
+    "koreanYear": 2025,
+    "globalYear": 1951
+  },
+  "oecd-long-term-care-1": {
+    "koreanYear": 2025
+  },
+  "unesco-sdg4-education-1": {
+    "globalYear": 2015,
+    "koreanYear": 2025
+  },
+  "oecd-pisa-1": {
+    "globalYear": 2000,
+    "koreanYear": 2025
+  },
+  "unesco-global-citizenship-1": {
+    "globalYear": 2015,
+    "koreanYear": 2025
+  },
+  "unesco-higher-education-1": {
+    "globalYear": 2019,
+    "koreanYear": 2025
+  },
+  "unesco-tvet-1": {
+    "globalYear": 2022,
+    "koreanYear": 2025
+  },
+  "oecd-education-2030-1": {
+    "globalYear": 2015,
+    "koreanYear": 2025
+  },
+  "unesco-inclusive-education-1": {
+    "globalYear": 1994,
+    "koreanYear": 2025
+  },
+  "oecd-adult-skills-1": {
+    "globalYear": 2011,
+    "koreanYear": 2025
+  },
+  "unesco-education-emergencies-1": {
+    "koreanYear": 2025
+  },
+  "oecd-early-childhood-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.19",
+    "firstKoreanMention": "제6조"
+  },
+  "crc-op-sale-children-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "globalYear": 2002,
+    "globalDateLabel": "2002.01.18"
+  },
+  "crpd-accessibility-1": {
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.11.11"
+  },
+  "cedaw-gender-violence-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.11",
+    "globalYear": 1981,
+    "globalDateLabel": "1981.09.03"
+  },
+  "cat-torture-criminalization-1": {
+    "globalYear": 1987,
+    "globalDateLabel": "1987.06.26",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02"
+  },
+  "uncac-whistleblower-1": {
+    "globalYear": 2005,
+    "koreanYear": 2026
+  },
+  "uncac-preventive-1": {
+    "globalYear": 2005,
+    "koreanYear": 2025
+  },
+  "cedaw-political-participation-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.11",
+    "globalYear": 1981,
+    "globalDateLabel": "1981.09.03"
+  },
+  "codex-amr-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제42조"
+  },
+  "codex-nutrition-labelling-1": {
+    "koreanYear": 2026,
+    "globalYear": 1985
+  },
+  "codex-contaminants-1": {
+    "globalYear": 1995,
+    "koreanYear": 2025
+  },
+  "codex-pesticides-1": {
+    "koreanYear": 2026
+  },
+  "codex-biotechnology-1": {
+    "globalYear": 2003,
+    "koreanYear": 2026
+  },
+  "codex-haccp-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제1조"
+  },
+  "oecd-ai-principles-2": {
+    "globalYear": 2019,
+    "globalDateLabel": "2019.05",
+    "koreanYear": 2026
+  },
+  "budapest-cybercrime-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제50조의8"
+  },
+  "fatf-aml-cft-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제18조"
+  },
+  "imf-fsap-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제25조의3"
+  },
+  "iosco-securities-1": {
+    "globalYear": 1983,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제39조"
+  },
+  "iais-icp-1": {
+    "globalYear": 2011,
+    "globalDateLabel": "2011",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.01.31",
+    "firstKoreanMention": "제8조"
+  },
+  "ngfs-climate-risk-1": {
+    "globalYear": 2017,
+    "globalDateLabel": "2017.12.12",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제30조"
+  },
+  "undrr-sendai-1": {
+    "globalYear": 2015,
+    "koreanYear": 2026
+  },
+  "ramsar-wetlands-3": {
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.01",
+    "firstKoreanMention": "제11조"
+  },
+  "unep-montevideo-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제6조"
+  },
+  "imdrf-medical-device-1": {
+    "globalYear": 2011,
+    "globalDateLabel": "2011.10",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제25조의4"
+  },
+  "icrp-radiation-3": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.19",
+    "firstKoreanMention": "제25조"
+  },
+  "g20-crypto-1": {
+    "globalYear": 1999,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제8조"
+  },
+  "wef-fourth-ir-1": {
+    "globalYear": 1971,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.22",
+    "firstKoreanMention": "제34조"
+  },
+  "unece-wp29-1": {
+    "globalYear": 1947,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제36조"
+  },
+  "wto-tbt-1": {
+    "koreanYear": 2024
+  },
+  "wto-sps-1": {
+    "koreanYear": 2023
+  },
+  "wco-harmonized-system-2": {
+    "koreanYear": 2023
+  },
+  "itu-5g-1": {
+    "globalYear": 1995,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제27조"
+  },
+  "itu-ai-governance-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.22",
+    "firstKoreanMention": "제22조"
+  },
+  "eu-gdpr-1": {
+    "globalYear": 2016,
+    "koreanYear": 2026
+  },
+  "nato-cyber-2": {
+    "globalYear": 2022,
+    "koreanYear": 2024
+  },
+  "uncitral-ecommerce-1": {
+    "globalYear": 1996,
+    "koreanYear": 2023
+  },
+  "opcw-national-authority-1": {
+    "globalYear": 1997,
+    "koreanYear": 1997
+  },
+  "crc-optional-protocol-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "globalYear": 1990,
+    "globalDateLabel": "1990.09.02"
+  },
+  "bbnj-marine-genetic-1": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.06.19",
+    "koreanYear": 2025
+  },
+  "unclos-continental-shelf-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.08.28",
+    "firstKoreanMention": "제12조의2"
+  },
+  "artemis-accords-korea-1": {
+    "globalYear": 2020,
+    "globalDateLabel": "2020",
+    "koreanYear": 2026
+  },
+  "eu-dma-korea-1": {
+    "globalYear": 2022,
+    "globalDateLabel": "2022.09.14",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.01",
+    "firstKoreanMention": "Act 21503 article 50"
+  },
+  "who-pandemic-agreement-korea-1": {
+    "globalYear": 2025,
+    "globalDateLabel": "2025.05.20",
+    "koreanYear": 2026
+  },
+  "un-plastics-treaty-korea-1": {
+    "koreanYear": 2024,
+    "koreanDateLabel": "2024.11"
+  },
+  "iais-ics-korea-1": {
+    "globalYear": 2024,
+    "koreanYear": 2025
+  },
+  "eu-battery-regulation-korea-1": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.07.12",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.03.17",
+    "firstKoreanMention": "Act 21470 article 20-4"
+  },
+  "icao-corsia-korea-1": {
+    "koreanYear": 2026
+  },
+  "unece-water-convention-korea-1": {
+    "globalYear": 2021,
+    "globalDateLabel": "2021.10",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제7조"
+  },
+  "fatf-proliferation-financing-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제4조의2"
+  },
+  "fatf-beneficial-ownership-1": {
+    "globalYear": 2013,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제5조의2"
+  },
+  "fatf-risk-based-approach-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제9조"
+  },
+  "imf-article-iv-2": {
+    "globalYear": 2026,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.11",
+    "firstKoreanMention": "제5조"
+  },
+  "imf-sdds-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.22",
+    "firstKoreanMention": "제7조"
+  },
+  "imf-fiscal-transparency-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.11",
+    "firstKoreanMention": "제12조"
+  },
+  "imf-capital-flows-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제17조"
+  },
+  "iosco-crypto-2": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.11.16",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02"
+  },
+  "iosco-securities-2": {
+    "globalYear": 2023,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제17조"
+  },
+  "iosco-defi-2": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.12",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제13조"
+  },
+  "iosco-esg-disclosure-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제11조"
+  },
+  "iosco-mmou-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제37조"
+  },
+  "iais-holistic-2": {
+    "globalYear": 2025,
+    "globalDateLabel": "2025.11",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.01.31",
+    "firstKoreanMention": "제3조"
+  },
+  "iais-climate-risk-2": {
+    "globalYear": 2025,
+    "globalDateLabel": "2025.11",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.01.31",
+    "firstKoreanMention": "제27조"
+  },
+  "iais-mmou-2": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.12",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.01.31",
+    "firstKoreanMention": "제11조의3"
+  },
+  "ngfs-nature-risks-2": {
+    "globalYear": 2022,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제58조"
+  },
+  "ngfs-net-zero-2": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024-2026",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제1조"
+  },
+  "ngfs-supervision-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제58조"
+  },
+  "ngfs-data-2": {
+    "globalYear": 2022,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제72조의2"
+  },
+  "undrr-sendai-2": {
+    "globalYear": 2015,
+    "globalDateLabel": "2015.03.18",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.22",
+    "firstKoreanMention": "제5조"
+  },
+  "undrr-sendai-monitor-2": {
+    "globalYear": 2015,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.22",
+    "firstKoreanMention": "제66조의9"
+  },
+  "undrr-early-warning-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.22",
+    "firstKoreanMention": "제38조"
+  },
+  "undrr-resilient-infra-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.08.28",
+    "firstKoreanMention": "제21조"
+  },
+  "undrr-national-platform-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.22",
+    "firstKoreanMention": "제12조의2"
+  },
+  "ramsar-inventory-2": {
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.01",
+    "firstKoreanMention": "제11조의2"
+  },
+  "ramsar-restoration-2": {
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.01",
+    "firstKoreanMention": "제18조"
+  },
+  "ramsar-regional-center-2": {
+    "globalYear": 1971,
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.01",
+    "firstKoreanMention": "제22조의2"
+  },
+  "ramsar-urban-wetlands-2": {
+    "globalYear": 1971,
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.01",
+    "firstKoreanMention": "제6조"
+  },
+  "fda-cgmp-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제38조의2"
+  },
+  "fda-fsma-2": {
+    "globalYear": 2015,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제48조의2"
+  },
+  "fda-clinical-trials-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제34조의5"
+  },
+  "imdrf-mdsap-2": {
+    "globalYear": 2026,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제19조"
+  },
+  "imdrf-udi-2": {
+    "globalYear": 2026,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제3조"
+  },
+  "imdrf-cybersecurity-2": {
+    "globalYear": 2026,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제9조"
+  },
+  "icrp-emergency-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.19",
+    "firstKoreanMention": "제2조의2"
+  },
+  "icrp-medical-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제26조"
+  },
+  "g7-climate-2": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.12.22",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제57조"
+  },
+  "g7-ai-governance-2": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.07.14",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.21",
+    "firstKoreanMention": "제5조"
+  },
+  "g7-economic-security-2": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.06.02",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.06.02",
+    "firstKoreanMention": "제40조"
+  },
+  "wef-4ir-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.06.02",
+    "firstKoreanMention": "제6조"
+  },
+  "wef-global-risks-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.22",
+    "firstKoreanMention": "제8조"
+  },
+  "wef-stakeholder-capitalism-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제36조"
+  },
+  "unece-wp29-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제35조의2"
+  },
+  "unece-water-convention-2": {
+    "globalYear": 2016,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제9조"
+  },
+  "unece-aarhus-2": {
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.23",
+    "firstKoreanMention": "제15조의2"
+  },
+  "wipo-patent-1": {
+    "globalYear": 1970,
+    "koreanYear": 1984
+  },
+  "wipo-patent-law-treaty-2": {
+    "globalYear": 2000,
+    "koreanYear": 2024
+  },
+  "wipo-budapest-treaty-2": {
+    "koreanYear": 2024,
+    "globalYear": 1977
+  },
+  "wipo-design-law-2": {
+    "globalYear": 2024,
+    "koreanYear": 2024
+  },
+  "wipo-trademark-law-2": {
+    "globalYear": 1994,
+    "koreanYear": 2024
+  },
+  "wto-agriculture-2": {
+    "globalYear": 1995,
+    "koreanYear": 2015
+  },
+  "wto-antidumping-2": {
+    "globalYear": 1994,
+    "koreanYear": 2024
+  },
+  "wto-gpa-2": {
+    "globalYear": 1994,
+    "koreanYear": 2024
+  },
+  "wco-ecommerce-2": {
+    "globalYear": 2018,
+    "koreanYear": 2024
+  },
+  "wco-ipr-border-2": {
+    "globalYear": 2007,
+    "koreanYear": 2024
+  },
+  "wco-data-model-2": {
+    "globalYear": 2002,
+    "koreanYear": 2024
+  },
+  "itu-radio-regulations-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제16조의2"
+  },
+  "itu-iot-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.04.21",
+    "firstKoreanMention": "제3조의2"
+  },
+  "itu-digital-inclusion-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.22",
+    "firstKoreanMention": "제1조"
+  },
+  "eu-gdpr-2": {
+    "globalYear": 2016,
+    "globalDateLabel": "2016.04",
+    "koreanYear": 2023
+  },
+  "eu-cbam-2": {
+    "globalYear": 2026,
+    "koreanYear": 2026
+  },
+  "eu-ai-act-2": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.03",
+    "koreanYear": 2026
+  },
+  "eu-dsa-2": {
+    "koreanYear": 2026
+  },
+  "mtcr-dual-use-2": {
+    "koreanYear": 2024,
+    "globalYear": 1987
+  },
+  "mtcr-missile-tech-2": {
+    "koreanYear": 2024
+  },
+  "mtcr-transshipment-2": {
+    "globalYear": 2018,
+    "koreanYear": 2024
+  },
+  "nato-interoperability-2": {
+    "koreanYear": 2024
+  },
+  "nato-emerging-tech-2": {
+    "globalYear": 2021,
+    "koreanYear": 2024
+  },
+  "nato-hybrid-threats-2": {
+    "globalYear": 2022,
+    "koreanYear": 2024
+  },
+  "unhcr-statelessness-2": {
+    "koreanYear": 2016,
+    "koreanDateLabel": "2016.12.20",
+    "firstKoreanMention": "제39조"
+  },
+  "unhcr-asylum-2": {
+    "globalYear": 1951,
+    "koreanYear": 2016,
+    "koreanDateLabel": "2016.12.20",
+    "firstKoreanMention": "제9조"
+  },
+  "unhcr-resettlement-2": {
+    "koreanYear": 2016,
+    "koreanDateLabel": "2016.12.20",
+    "firstKoreanMention": "제24조"
+  },
+  "uncitral-ecommerce-2": {
+    "globalYear": 1996,
+    "koreanYear": 2024
+  },
+  "uncitral-transport-2": {
+    "globalYear": 2013,
+    "globalDateLabel": "2013",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.10",
+    "firstKoreanMention": "제6조"
+  },
+  "opcw-cwc-national-authority-2": {
+    "globalYear": 1997,
+    "globalDateLabel": "1997.04",
+    "koreanYear": 2024
+  },
+  "opcw-cwc-export-control-2": {
+    "globalYear": 1996,
+    "koreanYear": 2026
+  },
+  "opcw-cwc-assistance-2": {
+    "globalYear": 1997,
+    "koreanYear": 2024
+  },
+  "crc-juvenile-justice-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제51조"
+  },
+  "crc-child-labor-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제14조"
+  },
+  "crc-education-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제5조"
+  },
+  "cat-national-mechanism-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제14조"
+  },
+  "cat-universal-jurisdiction-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제72조"
+  },
+  "cat-rehabilitation-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "globalYear": 1987,
+    "globalDateLabel": "1987.06.26"
+  },
+  "bbnj-marine-genetic-2": {
+    "globalYear": 2018,
+    "globalDateLabel": "2018.04.16",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.08.28",
+    "firstKoreanMention": "제78조"
+  },
+  "bbnj-mpa-2": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.02.20",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.08.28",
+    "firstKoreanMention": "제3조"
+  },
+  "bbnj-eia-2": {
+    "globalYear": 2018,
+    "globalDateLabel": "2018.09.04",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.08.28",
+    "firstKoreanMention": "제77조"
+  },
+  "unclos-territorial-sea-2": {
+    "koreanYear": 2018
+  },
+  "unclos-eez-2": {
+    "koreanYear": 2017,
+    "globalYear": 2017
+  },
+  "unclos-continental-shelf-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02"
+  },
+  "ilo-osh-severe-accident-3": {
+    "koreanYear": 2022,
+    "globalYear": 1981
+  },
+  "oecd-digital-gov-data-3": {
+    "globalYear": 2014,
+    "globalDateLabel": "2014.07.15",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.08.28"
+  },
+  "unfccc-ccus-3": {
+    "globalYear": 2025,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제21조"
+  },
+  "oecd-biotech-3": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.04.23",
+    "firstKoreanMention": "제10조"
+  },
+  "unep-circular-economy-3": {
+    "globalYear": 2024,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "제7조"
+  },
+  "fatf-virtual-assets-3": {
+    "globalYear": 2019,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제9조"
+  },
+  "iea-hydrogen-economy-3": {
+    "globalYear": 2024,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.18",
+    "firstKoreanMention": "제20조"
+  },
+  "who-pandemic-agreement-3": {
+    "globalYear": 2025,
+    "globalDateLabel": "2025.05.20",
+    "koreanYear": 2026
+  },
+  "eu-critical-raw-materials-3": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.18",
+    "firstKoreanMention": "제16조의2"
+  },
+  "eu-csddd-supply-chain-3": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.07.25",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.18",
+    "firstKoreanMention": "제13조"
+  },
+  "un-digital-compact-3": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.09",
+    "koreanYear": 2026
+  },
+  "eu-battery-regulation-3": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "제5조"
+  },
+  "imo-autonomous-ships-3": {
+    "globalYear": 2026,
+    "globalDateLabel": "2026.07.01",
+    "koreanYear": 2023,
+    "koreanDateLabel": "2023.06.28",
+    "firstKoreanMention": "제26조"
+  },
+  "oecd-transfer-pricing-1": {
+    "globalYear": 1995,
+    "koreanYear": 2024
+  },
+  "oecd-vat-guidelines-1": {
+    "globalYear": 2016,
+    "koreanYear": 2024
+  },
+  "oecd-tax-admin-3-1": {
+    "globalYear": 2020,
+    "koreanYear": 2025
+  },
+  "oecd-harmful-tax-1": {
+    "globalYear": 2015,
+    "koreanYear": 2024
+  },
+  "iaea-nuclear-safety-1": {
+    "globalYear": 1994,
+    "koreanYear": 2024
+  },
+  "iaea-fusion-1": {
+    "globalYear": 2006,
+    "koreanYear": 2024
+  },
+  "iaea-energy-1": {
+    "koreanYear": 2024,
+    "globalYear": 1957
+  },
+  "iea-kets-reform-1": {
+    "globalYear": 2025,
+    "koreanYear": 2025
+  },
+  "iea-energy-regulator-1": {
+    "globalYear": 2025,
+    "koreanYear": 2026
+  },
+  "iea-public-engagement-1": {
+    "globalYear": 2025,
+    "koreanYear": 2026
+  },
+  "iea-spatial-planning-1": {
+    "globalYear": 2025,
+    "koreanYear": 2026
+  },
+  "iea-oil-stockpiling-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제17조"
+  },
+  "iea-energy-efficiency-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.28",
+    "firstKoreanMention": "제13조"
+  },
+  "wto-dispute-settlement-1": {
+    "globalYear": 1995,
+    "koreanYear": 2025
+  },
+  "opcw-cwc-1": {
+    "globalYear": 1997,
+    "koreanYear": 2025
+  },
+  "nato-partnership-1": {
+    "globalYear": 2006,
+    "koreanYear": 2025
+  },
+  "opcw-cwc-industry-1": {
+    "globalYear": 1997,
+    "koreanYear": 2025
+  },
+  "un-arms-trade-treaty-1": {
+    "koreanYear": 2026
+  },
+  "unodc-human-trafficking-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제289조"
+  },
+  "fao-plant-genetic-1": {
+    "globalYear": 2026,
+    "koreanYear": 2024,
+    "koreanDateLabel": "2024.06.28",
+    "firstKoreanMention": "제8조"
+  },
+  "wada-code-1": {
+    "globalYear": 2003,
+    "koreanYear": 2021
+  },
+  "wada-prohibited-list-1": {
+    "globalYear": 2026,
+    "koreanYear": 2026
+  },
+  "wada-testing-1": {
+    "firstKoreanMention": "소재지정보"
+  },
+  "wada-tue-1": {
+    "firstKoreanMention": "도핑방지온라인교육"
+  },
+  "wada-laboratories-1": {
+    "firstKoreanMention": "운영됩니다"
+  },
+  "wada-education-1": {
+    "firstKoreanMention": "정리하였습니다"
+  },
+  "wada-results-management-1": {
+    "firstKoreanMention": "귀 기울이겠습니다"
+  },
+  "wada-abp-1": {
+    "globalYear": 2009,
+    "koreanYear": 2025
+  },
+  "wada-compliance-1": {
+    "koreanYear": 2025
+  },
+  "wada-code-2027-1": {
+    "globalYear": 2027,
+    "globalDateLabel": "2027.01.01"
+  },
+  "eu-reach-enforcement-decree": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제5조"
+  },
+  "who-ihr-enforcement-decree": {
+    "koreanYear": 2026
+  },
+  "eu-gdpr-pipa-enforcement-decree": {
+    "globalYear": 2018,
+    "globalDateLabel": "2018.05.25",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.11",
+    "firstKoreanMention": "제5조"
+  },
+  "cptpp-ecommerce-chapter": {
+    "globalYear": 2016,
+    "globalDateLabel": "2016.02.04",
+    "koreanYear": 2022
+  },
+  "unfccc-ndc-enforcement-decree": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제24조"
+  },
+  "icao-sarps-enforcement-decree": {
+    "globalYear": 2025,
+    "globalDateLabel": "2025.06.23",
+    "koreanYear": 2026
+  },
+  "codex-food-safety-enforcement-decree": {
+    "globalYear": 1969,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08"
+  },
+  "korus-ip-enforcement": {
+    "globalYear": 2012,
+    "koreanYear": 2026
+  },
+  "eu-korea-fta-sps": {
+    "globalYear": 2011,
+    "globalDateLabel": "2011.07",
+    "koreanYear": 2026
+  },
+  "eu-korea-fta-procurement": {
+    "globalYear": 2011,
+    "koreanYear": 2023
+  },
+  "fatf-travel-rule-fiu-guidance": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제10조의3"
+  },
+  "gdpr-breach-notification-pipc": {
+    "koreanYear": 2026
+  },
+  "gdpr-cross-border-transfer-pipc": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.11",
+    "firstKoreanMention": "제28조의9"
+  },
+  "imdrf-udi-mfds-notice": {
+    "globalYear": 2013,
+    "koreanYear": 2023
+  },
+  "nsg-export-control-nrc-notice": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "대외무역법 제19조 전략물자"
+  },
+  "iso-14001-ks-adoption": {
+    "globalYear": 2015,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "제6조"
+  },
+  "un-plastics-treaty-korea": {
+    "globalYear": 2022,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.08.20",
+    "firstKoreanMention": "제27조"
+  },
+  "kunming-montreal-gbf-korea": {
+    "globalYear": 2022,
+    "koreanYear": 2025
+  },
+  "oecd-green-budgeting-korea": {
+    "globalYear": 2017,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.11",
+    "firstKoreanMention": "제27조"
+  },
+  "eu-data-act-korea": {
+    "globalYear": 2023,
+    "koreanYear": 2025
+  },
+  "oecd-regulatory-policy-korea": {
+    "globalYear": 2012,
+    "globalDateLabel": "2012.03.22",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.12"
+  },
+  "un-tax-convention-korea": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.12.22",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제39조"
+  },
+  "undrip-indigenous-1": {
+    "globalYear": 2007,
+    "globalDateLabel": "2007.09.13",
+    "koreanYear": 2022,
+    "koreanDateLabel": "2022.07.05",
+    "firstKoreanMention": "제15조"
+  },
+  "fao-food-security-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제8조"
+  },
+  "korus-environment-chapter": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제5조"
+  },
+  "c40-seoul-climate-action": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제20조의2"
+  },
+  "gdpr-dpia-pipc-guidance": {
+    "globalYear": 2016,
+    "koreanYear": 2023
+  },
+  "iaea-safety-enforcement-decree": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.19",
+    "firstKoreanMention": "제8조"
+  },
+  "depa-digital-economy": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.05",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.08.28",
+    "firstKoreanMention": "전자정부법 제18조의2 지능형 전자정부서비스"
+  },
+  "itu-radio-kcc-notice": {
+    "globalYear": 2020,
+    "globalDateLabel": "2020.07.09",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제3조"
+  },
+  "unep-apell-me-notice": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제23조"
+  },
+  "iaea-radiation-safety-nssc-notice": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.19",
+    "firstKoreanMention": "제73조"
+  },
+  "unfccc-loss-damage-korea": {
+    "globalYear": 2015,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제69조"
+  },
+  "global-methane-pledge-korea": {
+    "globalYear": 2021,
+    "globalDateLabel": "2021",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "탄소중립기본법 제8조 2030년 감축 목표"
+  },
+  "unfccc-climate-finance-korea": {
+    "globalYear": 2025,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제22조"
+  },
+  "un-sdg-localization-korea": {
+    "globalYear": 2015,
+    "koreanYear": 2024
+  },
+  "busan-sdg-localization": {
+    "globalYear": 2026,
+    "globalDateLabel": "2026.12.08-10",
+    "koreanYear": 2022,
+    "koreanDateLabel": "2022.07.05",
+    "firstKoreanMention": "제5조"
+  },
+  "daejeon-sdg-science-city": {
+    "koreanYear": 2022,
+    "koreanDateLabel": "2022.07.05",
+    "firstKoreanMention": "제6조"
+  },
+  "oecd-tax-morale-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제15조"
+  },
+  "oecd-beps-treaty-abuse-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제5조"
+  },
+  "crpd-legal-capacity-1": {
+    "globalYear": 2008,
+    "globalDateLabel": "2008.05.03",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.03.17"
+  },
+  "korus-labor-chapter": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제5조"
+  },
+  "eu-korea-fta-tbt": {
+    "globalYear": 2011,
+    "globalDateLabel": "2011.07",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "국가표준기본법 제26조의2 무역기술장벽"
+  },
+  "korus-financial-services-chapter": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제14조"
+  },
+  "incheon-healthy-city": {
+    "koreanYear": 2022,
+    "koreanDateLabel": "2022.07.05",
+    "firstKoreanMention": "제30조"
+  },
+  "eu-circular-economy-enforcement-decree": {
+    "globalYear": 2008,
+    "koreanYear": 2026
+  },
+  "iclei-korea-sustainability": {
+    "koreanYear": 2022,
+    "koreanDateLabel": "2022.07.05",
+    "firstKoreanMention": "지속가능발전 기본법 제8조 지방기본전략"
+  },
+  "iso-9001-ks-adoption": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "제8조"
+  },
+  "oecd-dac-oda-korea": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.09.11",
+    "firstKoreanMention": "제17조"
+  },
+  "iso-45001-ks-adoption": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "제15조"
+  },
+  "iso-27001-ks-adoption": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "제25조"
+  },
+  "codex-ks-adoption": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제14조"
+  },
+  "iso-22000-ks-adoption": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "제18조"
+  },
+  "imo-solas-enforcement-decree": {
+    "globalYear": 2002,
+    "koreanYear": 2021
+  },
+  "imo-marpol-enforcement-decree": {
+    "globalYear": 2022,
+    "koreanYear": 2026
+  },
+  "rcep-ecommerce-chapter": {
+    "koreanYear": 2025
+  },
+  "basel3-lcr-fss-guidance": {
+    "globalYear": 2013,
+    "globalDateLabel": "2013.01.06",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.01",
+    "firstKoreanMention": "제9조"
+  },
+  "basel3-nsfr-fss-guidance": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.01",
+    "firstKoreanMention": "제11조"
+  },
+  "iosco-market-conduct-fss": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제70조"
+  },
+  "basel3-leverage-ratio-fsc": {
+    "globalYear": 2025,
+    "globalDateLabel": "2025",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.01",
+    "firstKoreanMention": "제40조"
+  },
+  "basel3-large-exposures-fsc": {
+    "globalYear": 2014,
+    "globalDateLabel": "2014.04.15",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.01",
+    "firstKoreanMention": "은행법 제35조 동일차주 신용공여"
+  },
+  "fsb-climate-stress-test-fsc": {
+    "globalYear": 2022,
+    "koreanYear": 2025
+  },
+  "ich-gcp-mfds-notice": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제1조"
+  },
+  "who-air-quality-me-notice": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "환경정책기본법 제12조 환경기준의 설정"
+  },
+  "codex-gsfa-mfds-notice": {
+    "globalYear": 1995,
+    "koreanYear": 2023
+  },
+  "iec-62304-ks-adoption": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "제22조의2"
+  },
+  "nato-2percent-korea": {
+    "globalYear": 2014,
+    "koreanYear": 2024
+  },
+  "itu-t-tta-standards": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.01",
+    "firstKoreanMention": "제3조"
+  },
+  "iso-13485-ks-adoption": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "제17조"
+  },
+  "bbnj-high-seas-korea-2": {
+    "globalYear": 2022,
+    "globalDateLabel": "2022.03.07",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.01",
+    "firstKoreanMention": "제4조"
+  },
+  "iec-60601-ks-adoption": {
+    "globalYear": 2015,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.02.19",
+    "firstKoreanMention": "제24조"
+  },
+  "oecd-beps-cbcr-1": {
+    "globalYear": 2016,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제16조"
+  },
+  "iea-carbon-neutrality-commission-1": {
+    "globalYear": 2025,
+    "koreanYear": 2026
+  },
+  "c40-gyeonggi-climate": {
+    "globalYear": 2030,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제17조"
+  },
+  "jeju-carbon-neutral-island": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제36조의3"
+  },
+  "oecd-beps-map-1": {
+    "globalYear": 2017,
+    "globalDateLabel": "2017.06.07",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제51조의2"
+  },
+  "who-healthy-cities-korea": {
+    "globalYear": 1986,
+    "globalDateLabel": "1986",
+    "koreanYear": 2022,
+    "koreanDateLabel": "2022.07.05",
+    "firstKoreanMention": "제13조"
+  },
+  "newborn-genomic-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제2조"
+  },
+  "ifrs-sustainability-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.03.17",
+    "firstKoreanMention": "제20조"
+  },
+  "basel-transboundary-waste-1": {
+    "globalYear": 1989,
+    "globalDateLabel": "1989.03.22",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.01",
+    "firstKoreanMention": "폐기물국가간이동법 제1조 바젤협약 시행"
+  },
+  "icao-corsia-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.11.13",
+    "firstKoreanMention": "제9조"
+  },
+  "wco-safe-framework-1": {
+    "globalYear": 2013,
+    "globalDateLabel": "2013",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026"
+  },
+  "iaea-nuclear-safety-standards-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.19",
+    "firstKoreanMention": "제4조"
+  },
+  "codex-food-safety-1": {
+    "globalYear": 2026,
+    "globalDateLabel": "2026.08.31",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제44조의2"
+  },
+  "unesco-ai-ethics-2": {
+    "globalYear": 2020,
+    "globalDateLabel": "2021.11",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2021.11",
+    "firstKoreanMention": "Korea AI Ethics Standards"
+  },
+  "outer-space-treaty-2": {
+    "globalYear": 1967,
+    "globalDateLabel": "1967",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025"
+  },
+  "imf-fsap-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제35조"
+  },
+  "iais-icp-2": {
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.01.31",
+    "firstKoreanMention": "제20조"
+  },
+  "iais-ics-2": {
+    "globalYear": 2024,
+    "koreanYear": 2025
+  },
+  "ngfs-scenarios-2": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제71조"
+  },
+  "uncitral-insolvency-2": {
+    "globalYear": 1997,
+    "globalDateLabel": "1997",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026",
+    "firstKoreanMention": "한국 통합도산법"
+  },
+  "issb-esg-disclosure-3": {
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.04.01",
+    "firstKoreanMention": "제3조"
+  },
+  "unfccc-adaptation-3": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제38조"
+  },
+  "basel-waste-me-notice": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.03.17",
+    "firstKoreanMention": "전자제품등자원순환법 제9조 유해물질 함유기준"
+  },
+  "who-pandemic-agreement-korea": {
+    "globalYear": 2025,
+    "globalDateLabel": "2025.05.20",
+    "koreanYear": 2026
+  },
+  "global-digital-compact-korea": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.22",
+    "firstKoreanMention": "제6조"
+  },
+  "eu-cbam-korea": {
+    "globalYear": 2026,
+    "globalDateLabel": "2026.01.01",
+    "koreanYear": 2026
+  },
+  "eu-dsa-korea-platform": {
+    "globalYear": 2022,
+    "globalDateLabel": "2022",
+    "koreanYear": 2024,
+    "koreanDateLabel": "2024",
+    "firstKoreanMention": "EU DSA fully applicable (Feb); Korea amends Telecommunications Business Act"
+  },
+  "imf-fiscal-transparency-korea": {
+    "globalYear": 2019,
+    "globalDateLabel": "2019",
+    "koreanYear": 2020,
+    "koreanDateLabel": "2020",
+    "firstKoreanMention": "Korea amends National Finance Act introducing fiscal rules"
+  },
+  "cat-torture-1": {
+    "globalYear": 1984,
+    "globalDateLabel": "1984",
+    "koreanYear": 1995,
+    "koreanDateLabel": "1995",
+    "firstKoreanMention": "Korea accession to CAT / domestic implementation track"
+  },
+  "oecd-beps-pillar2-korea": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제73조의2"
+  },
+  "issb-esg-korea": {
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.04.01",
+    "firstKoreanMention": "제16조"
+  },
+  "codex-food-additives-1": {
+    "globalYear": 1984,
+    "globalDateLabel": "1984",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025"
+  },
+  "who-water-quality-me-notice": {
+    "globalYear": 2017,
+    "globalDateLabel": "2017",
+    "koreanYear": 2022,
+    "koreanDateLabel": "2022"
+  },
+  "eu-ai-act-korea": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024",
+    "koreanYear": 2024,
+    "koreanDateLabel": "2024",
+    "firstKoreanMention": "EU AI Act enters into force (Aug); Korea enacts AI Basic Act (Dec)"
+  },
+  "eu-crma-korea-resources": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.01.02",
+    "firstKoreanMention": "제2조의2"
+  },
+  "ai-high-impact-1": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.06.13",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.21",
+    "firstKoreanMention": "Act 21311 article 2 item 4"
+  },
+  "ai-fria-1": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.06.13",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.21",
+    "firstKoreanMention": "Act 21311 article 35"
+  },
+  "ai-local-rep-1": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.06.13",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.21",
+    "firstKoreanMention": "Act 21311 article 36"
+  },
+  "issb-kssb-roadmap-2026": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.06",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.08",
+    "firstKoreanMention": "FSC ESG disclosure roadmap 8 July 2026"
+  },
+  "fatf-ubo-registry-1": {
+    "firstKoreanMention": "논의하고 발표하였다"
+  },
+  "fatf-dnfbp-aml-1": {
+    "firstKoreanMention": "추진할 예정이다"
+  },
+  "who-ihr-nia-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제8조의5"
+  },
+  "eudi-mobile-rrn-1": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.04.11",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.07.22",
+    "firstKoreanMention": "Act 20677 mobile resident card"
+  },
+  "oecd-ncp-rbc-2023": {
+    "firstKoreanMention": "아시아 프로젝트"
+  },
+  "eu-dora-operational-resilience-1": {
+    "globalYear": 2022,
+    "globalDateLabel": "2022.12.14",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "Act 22048 article 21"
+  },
+  "eu-nis2-cyber-1": {
+    "globalYear": 2022,
+    "globalDateLabel": "2022.12.14",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "Act 21988 article 48-3"
+  },
+  "eu-cra-product-cyber-1": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.10.23",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "Act 21988 article 48-5"
+  },
+  "oecd-pillar2-globe-1": {
+    "globalYear": 2021,
+    "globalDateLabel": "2021",
+    "koreanYear": 2024,
+    "koreanDateLabel": "2024",
+    "firstKoreanMention": "국제조세조정법 글로벌최저한세"
+  },
+  "fatf-travel-rule-1": {
+    "globalYear": 2012,
+    "globalDateLabel": "2012.02.16",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제5조의3"
+  },
+  "singapore-convention-mediation-1": {
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.10.01",
+    "firstKoreanMention": "제18조의3"
+  },
+  "ilo-mlc-maritime-labour-1": {
+    "globalYear": 2006,
+    "globalDateLabel": "2006",
+    "koreanYear": 2014,
+    "koreanDateLabel": "2014",
+    "firstKoreanMention": "선원법 MLC 정합 트랙"
+  },
+  "imo-marpol-annex-vi-1": {
+    "globalYear": 2005,
+    "globalDateLabel": "2005.05.19",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.08.28",
+    "firstKoreanMention": "해양환경관리법 선박 대기오염"
+  },
+  "iaea-joint-convention-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.05.19",
+    "firstKoreanMention": "제70조"
+  },
+  "att-arms-trade-1": {
+    "globalYear": 2013,
+    "globalDateLabel": "2013.04.02",
+    "koreanYear": 2026
+  },
+  "ottawa-mine-ban-1": {
+    "globalYear": 1997,
+    "globalDateLabel": "1997",
+    "koreanYear": 2026,
+    "koreanDateLabel": "1997–26",
+    "firstKoreanMention": "대인지뢰·특정무기 국내법"
+  },
+  "crpd-optional-protocol-1": {
+    "globalYear": 2006,
+    "globalDateLabel": "2006.12.13",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.11.11",
+    "firstKoreanMention": "제38조"
+  },
+  "istanbul-convention-violence-1": {
+    "globalYear": 2026,
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제7조"
+  },
+  "global-compact-migration-1": {
+    "globalYear": 2018,
+    "globalDateLabel": "2018",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2018–26",
+    "firstKoreanMention": "출입국관리법·이주정책 어휘"
+  },
+  "un-toc-trafficking-protocol-1": {
+    "globalYear": 2003,
+    "globalDateLabel": "2003.09.29",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제22조의11"
+  },
+  "eiti-extractive-transparency-1": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제11조의2"
+  },
+  "ifrs17-insurance-1": {
+    "globalYear": 2017,
+    "globalDateLabel": "2017.05",
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.04.01",
+    "firstKoreanMention": "외부감사법 제5조 국제회계기준"
+  },
+  "psd2-open-banking-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.02",
+    "firstKoreanMention": "제6조의3"
+  },
+  "fido-passkey-auth-1": {
+    "globalYear": 2024,
+    "koreanYear": 2022,
+    "koreanDateLabel": "2022.10.20",
+    "firstKoreanMention": "제6조"
+  },
+  "artemis-accords-space-1": {
+    "globalYear": 2020,
+    "globalDateLabel": "2020",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2020–26",
+    "firstKoreanMention": "우주개발진흥법"
+  },
+  "cape-town-aircraft-protocol-1": {
+    "globalYear": 2001,
+    "globalDateLabel": "2001.11.16",
+    "koreanYear": 2022,
+    "koreanDateLabel": "2022.04.21",
+    "firstKoreanMention": "제3조"
+  },
+  "wto-trips-ip-1": {
+    "globalYear": 1994,
+    "globalDateLabel": "1994",
+    "koreanYear": 2026,
+    "koreanDateLabel": "1994–26",
+    "firstKoreanMention": "특허법·저작권법 TRIPS 최소기준"
+  },
+  "paris-ndc-climate-1": {
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.10.08",
+    "firstKoreanMention": "제6조"
+  },
+  "kunming-montreal-biodiversity-1": {
+    "globalYear": 2022,
+    "globalDateLabel": "2022",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2022–26",
+    "firstKoreanMention": "생물다양성 보전 및 이용에 관한 법률"
+  },
+  "ai-basic-act-labeling-transparency-1": {
+    "globalYear": 2024,
+    "globalDateLabel": "2024.06.13",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.21",
+    "firstKoreanMention": "Act 21311 article 31"
+  }
+}

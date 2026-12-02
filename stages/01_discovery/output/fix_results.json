@@ -1,0 +1,134 @@
+[
+  {
+    "id": "tax-001",
+    "action": "fix",
+    "globalSource": "https://www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html",
+    "koreanSource": "https://www.law.go.kr/법령/국제조세조정에관한법률",
+    "koreanSourceLabelKo": "국가법령정보센터 · 국제조세조정에 관한 법률 제5장(글로벌최저한세)",
+    "confidence": 86,
+    "matchedConcepts": [
+      { "global": "Global Anti-Base Erosion (GloBE)", "korean": "글로벌최저한세" },
+      { "global": "Pillar Two", "korean": "국제조세조정" },
+      { "global": "minimum effective tax rate", "korean": "최저한세" }
+    ],
+    "note": "OECD-LEGAL-0506 is Generation IV Nuclear Energy (API title verified). Replaced with OECD GloBE Model Rules (Pillar Two) topic page (GloBE, 15% minimum, IIR/UTPR). Korean end: 국제조세조정법 제5장 글로벌최저한세 (lsId=000603) verified."
+  },
+  {
+    "id": "pillar-one-1",
+    "action": "fix",
+    "globalSource": "https://www.oecd.org/en/topics/sub-issues/reallocation-of-taxing-rights-to-market-jurisdictions/multilateral-convention-to-implement-amount-a-of-pillar-one.html",
+    "koreanSource": "https://www.mof.go.kr/",
+    "koreanSourceLabelKo": "기획재정부",
+    "confidence": 84,
+    "matchedConcepts": [
+      { "global": "Amount A of Pillar One", "korean": "Pillar One" },
+      { "global": "reallocation of taxing rights", "korean": "과세권" },
+      { "global": "digital service taxes", "korean": "디지털세" }
+    ],
+    "note": "OECD-LEGAL-0507 is IUU fishing recommendation (API title verified). Replaced with OECD Multilateral Convention to Implement Amount A of Pillar One page (Amount A, taxing-right reallocation, DST removal)."
+  },
+  {
+    "id": "crypto-tax-1",
+    "action": "fix",
+    "globalSource": "https://www.oecd.org/en/publications/international-standards-for-automatic-exchange-of-information-in-tax-matters_896d79d1-en.html",
+    "koreanSource": "https://www.mof.go.kr/",
+    "koreanSourceLabelKo": "기획재정부",
+    "confidence": 82,
+    "matchedConcepts": [
+      { "global": "Crypto-Asset Reporting Framework (CARF)", "korean": "가상자산보고체계" },
+      { "global": "automatic exchange of tax information", "korean": "자동 교환" },
+      { "global": "crypto-assets", "korean": "가상자산" }
+    ],
+    "note": "OECD-LEGAL-0500 is health-systems declaration (API title verified). Replaced with OECD International Standards for AEOI publication (June 2023), which includes CARF and automatic exchange on crypto-asset transactions."
+  },
+  {
+    "id": "pisa-education-1",
+    "action": "fix",
+    "globalSource": "https://www.oecd.org/en/about/programmes/pisa.html",
+    "koreanSource": "https://www.moe.go.kr/",
+    "koreanSourceLabelKo": "교육부",
+    "confidence": 80,
+    "matchedConcepts": [
+      { "global": "Programme for International Student Assessment (PISA)", "korean": "PISA" },
+      { "global": "reading, mathematics and science", "korean": "교육개혁" },
+      { "global": "student assessment", "korean": "학교혁신" }
+    ],
+    "note": "OECD-LEGAL-0402 is public-investment recommendation (API title verified). Replaced with official OECD PISA programme page (15-year-old assessment, education-system comparison)."
+  },
+  {
+    "id": "pension-reform-1",
+    "action": "remove",
+    "note": "No fetchable OECD Pensions at a Glance primary source (publication and programme URLs return 404 on new oecd.org). OECD pension-spending indicator page covers expenditure definitions only—not recurring reform-cycle thesis. NPS homepage alone cannot anchor global echo."
+  },
+  {
+    "id": "labor-reform-1",
+    "action": "remove",
+    "note": "No fetchable OECD Employment Outlook primary source (series/publication URLs return 404; employment topic page is generic ALMP/job-quality content without flexibilization/non-regular-employment template language). OECD-LEGAL-0312 is infosec guidelines (API verified). Cannot honestly support flexibilization echo claim."
+  },
+  {
+    "id": "soft-power-1",
+    "action": "fix",
+    "globalSource": "https://www.unesco.org/creativity/en/2005-convention",
+    "koreanSource": "https://www.mcst.go.kr/",
+    "koreanSourceLabelKo": "문화체육관광부",
+    "confidence": 72,
+    "matchedConcepts": [
+      { "global": "Protection and Promotion of the Diversity of Cultural Expressions", "korean": "K-콘텐츠" },
+      { "global": "Cinema/Audiovisual", "korean": "문화 수출" },
+      { "global": "cultural diversity", "korean": "한류" }
+    ],
+    "note": "OECD-LEGAL-0449 is AI Recommendation (API title verified), not cultural export. Replaced with UNESCO 2005 Convention on Cultural Diversity (Cinema/Audiovisual sector; states promote cultural expressions)."
+  },
+  {
+    "id": "platform-worker-1",
+    "action": "fix",
+    "globalSource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L2831",
+    "koreanSource": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=12759",
+    "koreanSourceLabelKo": "고용노동부 · 플랫폼 종사자 보호 입법 지원",
+    "confidence": 88,
+    "matchedConcepts": [
+      { "global": "improving working conditions in platform work", "korean": "플랫폼 종사자" },
+      { "global": "platform work", "korean": "특수고용" },
+      { "global": "presumption of employment", "korean": "근로자성" }
+    ],
+    "note": "CELEX typo 32024L02831 is dead (EUR-Lex 404 via Jina). Correct directive: 32024L2831 — Directive (EU) 2024/2831 on improving working conditions in platform work (23 Oct 2024)."
+  },
+  {
+    "id": "housing-policy-1",
+    "action": "remove",
+    "note": "Original IMF Issues/2023/ URL 404. IMF Korea 2025 Article IV publication loads (Nov 2025) but fetched press-release/staff-report text contains no housing/real-estate/LTV/DSR/mortgage references—cannot support oscillating housing-policy echo claim. korea.kr MOLIT search is generic."
+  },
+  {
+    "id": "media-pressure-1",
+    "action": "fix",
+    "globalSource": "https://rsf.org/en",
+    "koreanSource": "https://www.law.go.kr/법령/방송법",
+    "koreanSourceLabelKo": "국가법령정보센터 · 방송법",
+    "confidence": 68,
+    "matchedConcepts": [
+      { "global": "press freedom", "korean": "언론 자유" },
+      { "global": "media", "korean": "방송" },
+      { "global": "licensing", "korean": "방송 허가" }
+    ],
+    "note": "kocsc.go.kr dead/dissolved agency (2025). Replaced Korean source with 방송법: 제9조 broadcast licensing via 방송미디어통신위원회—supports structural licensing-pressure claim. RSF global end retained for press-freedom framing."
+  },
+  {
+    "id": "judicial-pressure-1",
+    "action": "fix",
+    "globalSource": "https://upr-info.org/en/review/korea-republic",
+    "koreanSource": "https://www.law.go.kr/법령/검찰청법",
+    "koreanSourceLabelKo": "국가법령정보센터 · 검찰청법",
+    "confidence": 62,
+    "matchedConcepts": [
+      { "global": "rule of law", "korean": "검찰청" },
+      { "global": "judicial independence", "korean": "검찰" },
+      { "global": "prosecution", "korean": "검찰권" }
+    ],
+    "note": "lsId=001700 resolves to 민사소송법 (Civil Procedure Act), not 검찰청법. Permalink https://www.law.go.kr/법령/검찰청법 loads 검찰청법 제1조 (prosecution organization/mandate)—not 오류페이지."
+  },
+  {
+    "id": "fake-news-1",
+    "action": "remove",
+    "note": "False Korean claim: 인공지능기본법 has no 허위조작정보 provision (lsId=014820 verified—제31조 is AI transparency/labeling only; no 허위/조작정보 matches). deepfake-1 already covers real deepfake/labeling duties. No honest Korean disinformation-statute source found for this row; EU DSA global end does not salvage fabricated Korean anchor."
+  }
+]

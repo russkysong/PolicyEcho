@@ -1,0 +1,91 @@
+{
+  "name": "policyecho",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3010",
+    "build": "node scripts/data/copy-ort-wasm.mjs && npm run backfill-agenda-arcs && npm run export-patterns && npm run embeddings && npm run export-patterns && npm run cluster-themes && next build",
+    "build:static": "node scripts/data/copy-ort-wasm.mjs && npm run export-patterns && npm run check-data && next build",
+    "build:with-archives": "node scripts/data/copy-ort-wasm.mjs && npm run backfill-agenda-arcs && npm run export-patterns && npm run embeddings && npm run export-patterns && npm run cluster-themes && npm run backfill-archives && next build",
+    "deploy": "npm run deploy:full",
+    "deploy:full": "npm run build && npm run check-data && npx wrangler pages deploy out --project-name policyecho --commit-dirty=true",
+    "deploy:static": "npm run build:static && npx wrangler pages deploy out --project-name policyecho --commit-dirty=true",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit --incremental false",
+    "test": "node scripts/check/check-added-disclaimers.mjs --self-test && vitest run",
+    "check-data": "node scripts/verify/check-pattern-quality.mjs",
+    "ci": "npm run type-check && npm run lint && npm run test && npm run check-data && npm run build && npm run verify-echo-brief",
+    "ci:audit": "npm run ci && node scripts/verify/stamp-quality-audit.mjs",
+    "verify-echo-brief": "node scripts/verify/verify-echo-brief-export.mjs",
+    "verify-sources": "node scripts/verify/verify-source-urls.mjs",
+    "stamp-quality-audit": "node scripts/verify/stamp-quality-audit.mjs",
+    "backfill-archives": "node scripts/data/backfill-archives.mjs",
+    "backfill-archives:full": "node scripts/data/backfill-archives.mjs --recheck",
+    "max-fill-archives": "node scripts/data/max-fill-archives.mjs",
+    "export-patterns": "npx tsx scripts/data/export-patterns-json.ts",
+    "backfill-agenda-arcs": "npx tsx scripts/data/backfill-agenda-arcs.ts",
+    "promote-agenda-arcs": "npx tsx scripts/merge/promote-structured-arcs.ts",
+    "embeddings": "node scripts/data/run-embeddings.js",
+    "cluster-themes": "node scripts/data/run-clustering.js",
+    "verify-source-shapes": "node scripts/verify/validate-source-url-shapes.mjs",
+    "security": "npm audit --audit-level=high",
+    "check:disclaimers": "node scripts/check/check-added-disclaimers.mjs --base origin/main"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.2.0",
+    "fast-xml-parser": "^5.6.0",
+    "lucide-react": "^1.18.0",
+    "next": "^15.5.25",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.0",
+    "sonner": "^2.0.7"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.5",
+    "@opennextjs/cloudflare": "^1.19.11",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.0.3",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.3",
+    "happy-dom": "^20.10.2",
+    "jsdom": "^29.1.1",
+    "postcss": "8.5.28",
+    "tailwindcss": "^3.4.16",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.2",
+    "vitest": "^4.1.4"
+  },
+  "overrides": {
+    "undici": "7.30.1",
+    "ws": "8.21.3",
+    "vite": "8.3.5",
+    "browserslist": "4.28.9",
+    "form-data": "4.0.6",
+    "js-yaml": "4.3.2",
+    "nanoid": "3.3.18",
+    "sharp": "0.35.5",
+    "onnxruntime-node": "1.30.0",
+    "minimatch@3": {
+      "brace-expansion": "1.1.21"
+    },
+    "minimatch@8": {
+      "brace-expansion": "2.1.4"
+    },
+    "minimatch@10": {
+      "brace-expansion": "5.0.9"
+    },
+    "postcss": "8.5.28",
+    "adm-zip": "0.6.1"
+  }
+}

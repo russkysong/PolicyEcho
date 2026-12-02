@@ -1,0 +1,9 @@
+# Embedding computation dependencies for PolicyEcho
+# Install with: pip install -r scripts/requirements-embeddings.txt
+
+sentence-transformers>=4.0.0
+torch>=2.4.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+# Theme clustering (cluster-themes.py); falls back to KMeans if absent.
+bertopic>=0.17.0
