@@ -59,3 +59,7 @@ CLAUDE.local.md
 .cursor/
 .claude/
 .impeccable/
+
+# Local agent loop and skills (kept out of the public repo)
+/program.md
+/skills/

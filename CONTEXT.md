@@ -20,7 +20,6 @@ Each stage writes to `output/`. Edit any output before the next stage; the agent
 | Run methodologies on patterns | `stages/02_analysis/` | `lib/pattern-enrichment.ts`, prior `01_discovery/output/` |
 | Build, audit, deploy | `stages/03_publication/` | `next.config.ts`, `02_analysis/output/`, stage `references/` |
 | UI or feature work | (no stage) | `app/`, `components/`, `lib/`, `README.md` routes table |
-| Quality research loop | `program.md` | `scripts/eval/autoresearch_eval.py` (do not edit). Skill: `karpathy-autoresearch`. Agent: `policyecho-autoresearch` |
 | Onboarding | `_config/shared/setup/questionnaire.md` | `_config/shared/` |
 
 ## Shared resources (Layer 3)

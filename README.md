@@ -6,9 +6,9 @@
 | --- | --- |
 | `README.md` | `scripts/` |
 | `CONTEXT.md` | `stages/` |
-| `app/` | `skills/` |
-| `components/` | `_config/` |
-| `lib/` | `program.md` |
+| `app/` | `_config/` |
+| `components/` | |
+| `lib/` | |
 
 > Forensic dashboard tracing how global governance agendas echo into Korean law, agencies, and courts.
 
