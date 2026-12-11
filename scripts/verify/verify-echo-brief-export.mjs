@@ -8,7 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const root = path.join(__dirname, '..');
+const root = path.join(__dirname, '..', '..');
 const scratch = process.env.SCRATCH_DIR
   || '/var/folders/26/n7zxw36n6x1f8dzlytk6jffm0000gn/T/grok-goal-341baabc33ad/implementer';
 const sampleDir = path.join(scratch, 'pattern-detail-samples');

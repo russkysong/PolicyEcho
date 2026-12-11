@@ -17,7 +17,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const root = path.join(__dirname, '..');
+const root = path.join(__dirname, '..', '..');
 const OUT = path.join(root, 'data', 'source-archives.json');
 const PATTERNS = path.join(root, 'data', 'patterns-export.json');
 

@@ -10,7 +10,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const root = path.join(__dirname, '..');
+const root = path.join(__dirname, '..', '..');
 
 const DRAFT_PATH = path.join(root, 'stages/01_discovery/output/draft_patterns.json');
 const EXPORT_PATH = path.join(root, 'data/patterns-export.json');
