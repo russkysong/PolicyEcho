@@ -7,12 +7,12 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { patterns } from '../lib/patterns';
-import { echoPatterns, type EchoPattern } from '../app/lib/echoPatterns';
-import { CURATED_AGENDA_ARCS } from '../lib/agenda-arcs-curated-batch';
-import { CURATED_AGENDA_ARCS_REMAINDER } from '../lib/agenda-arcs-curated-remainder';
-import { structureFromEcho, structureFromPattern } from '../lib/structure-agenda-arc';
-import type { AgendaArc } from '../lib/agenda-arc';
+import { patterns } from '../../lib/patterns';
+import { echoPatterns, type EchoPattern } from '../../app/lib/echoPatterns';
+import { CURATED_AGENDA_ARCS } from '../../lib/agenda-arcs-curated-batch';
+import { CURATED_AGENDA_ARCS_REMAINDER } from '../../lib/agenda-arcs-curated-remainder';
+import { structureFromEcho, structureFromPattern } from '../../lib/structure-agenda-arc';
+import type { AgendaArc } from '../../lib/agenda-arc';
 
 function normalizeTopic(topic: string): string {
   return topic.toLowerCase().replace(/[^a-z0-9가-힣\s]/g, '').replace(/\s+/g, ' ').trim();
