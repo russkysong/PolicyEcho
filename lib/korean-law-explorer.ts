@@ -37,6 +37,8 @@ export interface PatternLawMapping {
   laws: KoreanLawRef[];
   /** Search terms for law.go.kr */
   searchTerms: string[];
+  /** English and Korean keywords used only to match explorer searches */
+  keywords?: string[];
 }
 
 // ── Law Name Extraction ────────────────────────────────────────
@@ -175,6 +177,42 @@ export interface LawMappingsData {
   mappings: PatternLawMapping[];
   uniqueLaws: KoreanLawRef[];
   stats: LawStats;
+}
+
+// ── Search ─────────────────────────────────────────────────────
+
+/** True when a pattern's topic, cited law names or search terms contain the query. */
+export function mappingMatchesQuery(mapping: PatternLawMapping, query: string): boolean {
+  const q = query.trim().toLowerCase();
+  if (!q) return true;
+  return (
+    mapping.topic.toLowerCase().includes(q) ||
+    mapping.laws.some(l => l.cleanName.toLowerCase().includes(q)) ||
+    mapping.searchTerms.some(t => t.toLowerCase().includes(q)) ||
+    (mapping.keywords ?? []).some(k => k.toLowerCase().includes(q))
+  );
+}
+
+/**
+ * Laws whose Korean name contains the query, or that are cited by a pattern
+ * matching it. Law names are Korean only, so an English query ("artificial
+ * intelligence") finds laws through the patterns that cite them.
+ */
+export function filterLawsByQuery(
+  laws: KoreanLawRef[],
+  mappings: PatternLawMapping[],
+  query: string,
+): KoreanLawRef[] {
+  const q = query.trim().toLowerCase();
+  if (!q) return laws;
+  const matchingPatternIds = new Set(
+    mappings.filter(m => mappingMatchesQuery(m, q)).map(m => m.patternId),
+  );
+  return laws.filter(l =>
+    l.cleanName.toLowerCase().includes(q) ||
+    l.name.toLowerCase().includes(q) ||
+    l.referencedBy.some(pid => matchingPatternIds.has(pid)),
+  );
 }
 
 // ── MCP Integration Notes ──────────────────────────────────────

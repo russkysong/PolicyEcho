@@ -41,3 +41,35 @@ describe('extractLawRefs canonical aliases', () => {
     expect(extractLawRefs('「새로운가상법」')).toEqual(['새로운가상법']);
   });
 });
+
+describe('filterLawsByQuery', () => {
+  const law = (name: string, referencedBy: string[]) => ({
+    name, cleanName: name, searchUrl: '', lawInfoUrl: '', status: 'enacted' as const, referencedBy,
+  });
+  const mapping = (patternId: string, topic: string, searchTerms: string[] = []) => ({
+    patternId, topic, echoCategory: 'ai', confidence: 80, koreanAgency: [], echoText: '', laws: [], searchTerms,
+  });
+  const laws = [law('인공지능기본법', ['ai-1']), law('개인정보 보호법', ['pipa-1'])];
+  const mappings = [mapping('ai-1', 'EU AI Act → Korea AI Basic Act'), mapping('pipa-1', 'GDPR → PIPA', ['data protection'])];
+
+  it('returns every law for an empty query', async () => {
+    const { filterLawsByQuery } = await import('./korean-law-explorer');
+    expect(filterLawsByQuery(laws, mappings, '  ')).toHaveLength(2);
+  });
+
+  it('matches Korean law names', async () => {
+    const { filterLawsByQuery } = await import('./korean-law-explorer');
+    expect(filterLawsByQuery(laws, mappings, '인공지능').map(l => l.name)).toEqual(['인공지능기본법']);
+  });
+
+  it('matches English queries through the patterns that cite a law', async () => {
+    const { filterLawsByQuery } = await import('./korean-law-explorer');
+    expect(filterLawsByQuery(laws, mappings, 'AI Act').map(l => l.name)).toEqual(['인공지능기본법']);
+    expect(filterLawsByQuery(laws, mappings, 'Data Protection').map(l => l.name)).toEqual(['개인정보 보호법']);
+  });
+
+  it('returns nothing when neither the law nor its patterns match', async () => {
+    const { filterLawsByQuery } = await import('./korean-law-explorer');
+    expect(filterLawsByQuery(laws, mappings, 'maritime')).toEqual([]);
+  });
+});

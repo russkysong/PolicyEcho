@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { Search, ExternalLink } from 'lucide-react';
 import { useLocale } from '@/lib/locale-context';
-import { lawGoKrSearchUrl } from '@/lib/korean-law-explorer';
+import { filterLawsByQuery, lawGoKrSearchUrl, mappingMatchesQuery } from '@/lib/korean-law-explorer';
 import { useLawMappings } from '@/lib/use-law-mappings';
 import { ECHO_CATEGORIES } from '@/lib/echo-categories';
 
@@ -50,25 +50,13 @@ export function KoreanLawExplorer() {
         return m?.echoCategory === categoryFilter;
       }));
     }
-    if (query.trim()) {
-      const q = query.trim().toLowerCase();
-      laws = laws.filter(l => l.cleanName.toLowerCase().includes(q) || l.name.toLowerCase().includes(q));
-    }
-    return laws;
+    return filterLawsByQuery(laws, patternMappings, query);
   }, [allLaws, statusFilter, categoryFilter, query, patternMappings]);
 
   const filteredPatterns = useMemo(() => {
     let mappings = patternMappings;
     if (categoryFilter !== 'all') mappings = mappings.filter(m => m.echoCategory === categoryFilter);
-    if (query.trim()) {
-      const q = query.trim().toLowerCase();
-      mappings = mappings.filter(m =>
-        m.topic.toLowerCase().includes(q) ||
-        m.laws.some(l => l.cleanName.toLowerCase().includes(q)) ||
-        m.searchTerms.some(t => t.toLowerCase().includes(q))
-      );
-    }
-    return mappings;
+    return mappings.filter(m => mappingMatchesQuery(m, query));
   }, [patternMappings, categoryFilter, query]);
 
   const isActivePill = (active: boolean) => active

@@ -85,6 +85,10 @@ export function buildPatternLawMappings(): PatternLawMapping[] {
       echoText,
       laws,
       searchTerms: [...new Set(searchTerms)].slice(0, 8),
+      keywords: [...new Set([
+        ...pattern.relatedKeywords,
+        ...pattern.matchedConcepts.map(mc => mc.global),
+      ].filter(Boolean))],
     };
   });
 }
