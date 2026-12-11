@@ -10,12 +10,16 @@
  *   data/patterns-export.json
  */
 
+import { execFileSync } from 'child_process';
 import fs from 'fs';
 import path from 'path';
 
 import { enrichedPatterns } from '@/lib/pattern-enrichment';
 import { calculateEchoStrength } from '@/lib/pattern-relationships';
 import { buildPatternLawMappings, getUniqueLaws, getLawStats } from '@/lib/korean-law-explorer-build';
+
+/** Repo-relative path for log lines, so build logs never record a home folder. */
+const rel = (p: string) => path.relative(process.cwd(), p);
 
 const outDir = path.join(process.cwd(), 'data');
 if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
@@ -46,7 +50,7 @@ const exportData = enrichedPatterns.map(p => ({
 
 const outPath = path.join(outDir, 'patterns-export.json');
 fs.writeFileSync(outPath, JSON.stringify(exportData, null, 2), 'utf-8');
-console.log(`Wrote ${outPath} with ${exportData.length} patterns.`);
+console.log(`Wrote ${rel(outPath)} with ${exportData.length} patterns.`);
 
 // ── Slim list projection (lib/patterns-list.ts consumes this) ──
 // Only the fields the list/search pages need, plus pre-computed scalars, so the
@@ -141,7 +145,7 @@ const listDataWithFamily = (listData as Record<string, unknown>[]).map((p) => {
 
 const listPath = path.join(publicDir, 'patterns-list.json');
 fs.writeFileSync(listPath, JSON.stringify(listDataWithFamily), 'utf-8');
-console.log(`Wrote ${listPath} with ${listDataWithFamily.length} patterns.`);
+console.log(`Wrote ${rel(listPath)} with ${listDataWithFamily.length} patterns.`);
 const familyGroups = [...byGlobal.values()].filter((a) => a.length >= 2).length;
 console.log(`Source families: ${familyGroups} shared globalSource groups.`);
 
@@ -159,7 +163,7 @@ fs.writeFileSync(
   JSON.stringify({ mappings: lawMappings, uniqueLaws, stats: lawStats }),
   'utf-8',
 );
-console.log(`Wrote ${lawMappingsPath} with ${lawMappings.length} mappings, ${uniqueLaws.length} laws.`);
+console.log(`Wrote ${rel(lawMappingsPath)} with ${lawMappings.length} mappings, ${uniqueLaws.length} laws.`);
 
 // ── Sitemap ──
 // Generated here (runs on every build) so it always covers the full corpus —
@@ -170,9 +174,25 @@ const sitemapUrls = [
   ...staticRoutes.map(r => `${SITE}${r}`),
   ...enrichedPatterns.map(p => `${SITE}/pattern/${p.id}`),
 ];
+// <lastmod>: the date of the last commit that changed the pattern data, so the
+// value only moves when the records do (not on every build). Omitted when git
+// history is unavailable.
+function dataLastModified(): string | null {
+  try {
+    const out = execFileSync(
+      'git',
+      ['log', '-1', '--format=%cs', '--', 'lib/patterns.ts', 'app/lib/echoPatterns.ts', 'data/'],
+      { encoding: 'utf-8', stdio: ['ignore', 'pipe', 'ignore'] },
+    ).trim();
+    return /^\d{4}-\d{2}-\d{2}$/.test(out) ? out : null;
+  } catch {
+    return null;
+  }
+}
+const lastmod = dataLastModified();
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${
-  sitemapUrls.map(u => `  <url><loc>${u}</loc></url>`).join('\n')
+  sitemapUrls.map(u => `  <url><loc>${u}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`).join('\n')
 }\n</urlset>\n`;
 const sitemapPath = path.join(publicDir, 'sitemap.xml');
 fs.writeFileSync(sitemapPath, sitemap, 'utf-8');
-console.log(`Wrote ${sitemapPath} with ${sitemapUrls.length} URLs.`);
+console.log(`Wrote ${rel(sitemapPath)} with ${sitemapUrls.length} URLs.`);
