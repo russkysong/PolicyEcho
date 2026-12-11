@@ -1,5 +1,5 @@
 /**
- * Critiquito P1 loading skeletons — pulse (not shimmer) bones for Tracker/Gallery.
+ * Design-critique P1 loading skeletons — pulse (not shimmer) bones for Tracker/Gallery.
  * Prefer CSS classes from globals.css (.skel, .skel--pulse, .skel-evidence-card, …).
  */
 

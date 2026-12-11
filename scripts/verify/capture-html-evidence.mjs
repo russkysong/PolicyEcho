@@ -5,6 +5,7 @@
  * files grep-able without RSC/JSON parsing.
  */
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execSync } from 'node:child_process';
@@ -12,7 +13,7 @@ import { execSync } from 'node:child_process';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..', '..');
 const scratch = process.env.SCRATCH_DIR
-  || '/var/folders/26/n7zxw36n6x1f8dzlytk6jffm0000gn/T/grok-goal-341baabc33ad/implementer';
+  || path.join(os.tmpdir(), 'policyecho-verify');
 const sampleDir = path.join(scratch, 'pattern-detail-samples');
 const PILOTS = ['cbdc-1', 'ai-1'];
 const MIN_LEN = 100;

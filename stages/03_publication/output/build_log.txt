@@ -3,7 +3,7 @@
 Full npm run ci passed before the final follow-up edits. The final state passed npm run type-check, npm run lint, npm test, npm run build:static and npm run verify-echo-brief.
 
 Final test output:
- RUN  v4.1.11 ~/Development/02 tools/policyecho
+ RUN  v4.1.11 .
 
 
  Test Files  29 passed (29)
@@ -21,22 +21,22 @@ Final static build output:
 > policyecho@0.1.0 export-patterns
 > npx tsx scripts/export-patterns-json.ts
 
-Wrote ~/Development/02 tools/policyecho/data/patterns-export.json with 572 patterns.
-Wrote ~/Development/02 tools/policyecho/public/patterns-list.json with 572 patterns.
+Wrote ./data/patterns-export.json with 572 patterns.
+Wrote ./public/patterns-list.json with 572 patterns.
 Source families: 84 shared globalSource groups.
-Wrote ~/Development/02 tools/policyecho/public/law-mappings.json with 572 mappings, 440 laws.
-Wrote ~/Development/02 tools/policyecho/public/sitemap.xml with 581 URLs.
+Wrote ./public/law-mappings.json with 572 mappings, 440 laws.
+Wrote ./public/sitemap.xml with 581 URLs.
 
 > policyecho@0.1.0 check-data
 > node scripts/check-pattern-quality.mjs
 
 check-pattern-quality OK — 572 patterns, export in sync, temporal + dual archives complete, no homepage Korean sources.
  ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
- We detected multiple lockfiles and selected the directory of ~/package-lock.json as the root directory.
+ We detected multiple lockfiles and selected the directory of a parent folder's package-lock.json as the root directory.
  To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
    See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
  Detected additional lockfiles:
-   * ~/Development/02 tools/policyecho/package-lock.json
+   * ./package-lock.json
 
    ▲ Next.js 15.5.25
    - Environments: .env.local

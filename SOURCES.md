@@ -98,16 +98,15 @@ Live HTTP **403** on these hosts is common for bots. Prefer the Wayback snapshot
 
 **Hard-floor remaps (2026-07-27):** primaries with no IA capture were pointed at the closest **topic-stable URL that already has an exact snapshot** (e.g. IMF AML hub → FATF Recommendations; OECD/UNFCCC thin hubs → Paris Agreement / LEGAL instruments; missing `law.go.kr` titles → related statutes that *are* archived such as 지능정보화기본법, 기후위기대응…기본법). Coverage: **~99% of patterns** have archived global **and** Korean primaries. Hard-floor remainder closed: chips.gov → NIST CHIPS; Treasury IRA tax path → home.treasury.gov IRA hub; Câmara PL 2630 → Marco Civil da Internet (Lei 12.965/2014). **100% of patterns** now have archived global and Korean primaries.
 
-## Researchy pass — 2026-09-09
+## Research pass — 2026-09-09
 
 - Remapped AI Basic Act Korean primaries that were mislabeled as `인공지능기본법` but pointed at `지능정보화기본법` → stable `https://www.law.go.kr/lsInfoP.do?lsId=014820` (인공지능 발전과 신뢰 기반 조성 등에 관한 기본법). Kept genuine `지능정보화기본법` rows (ITU digital inclusion / IoT).
 - Integrated 28 previously-PASS discovery drafts that were not yet in `lib/patterns.ts` / `app/lib/echoPatterns.ts` (corpus **509 → 537**). Ran `export-patterns` + `check-pattern-quality` (OK).
-- 2026-09-09 researchy batch 2: added live-researched IDs ai-high-impact-1, ai-fria-1, ai-local-rep-1, issb-kssb-roadmap-2026, fatf-ubo-registry-1, fatf-dnfbp-aml-1, who-ihr-nia-1, eudi-mobile-rrn-1, oecd-ncp-rbc-2023.
+- 2026-09-09 research batch 2: added live-researched IDs ai-high-impact-1, ai-fria-1, ai-local-rep-1, issb-kssb-roadmap-2026, fatf-ubo-registry-1, fatf-dnfbp-aml-1, who-ihr-nia-1, eudi-mobile-rrn-1, oecd-ncp-rbc-2023.
 
-## Researchy pass — 2026-09-13
+## Research pass — 2026-09-13
 
-- Owner `cursor-sep13` WIP merged on `researchy/patterns-and-fixes` (preserved).
 - Flagship dossier: `/dossier/ai-basic-act` (인공지능기본법 lsId 014820) — evidence tiers + primary sources; links Method/Cite.
 - Discovery `draft_patterns.json` was already fully integrated (349). Added **25** new PASS dyads (`draft_patterns_researchy_2026-09-13.json`) for origin diversity (EU DORA/NIS2/CRA, OECD Pillar Two, FATF Travel Rule, ILO MLC, IMO MARPOL, IAEA Joint Convention, ATT/Ottawa, CRPD OP, Istanbul, GCM, Palermo, EITI, IFRS 17, PSD2, FIDO, Artemis, Cape Town, TRIPS, Paris NDC, Kunming-Montreal, AI Act Art.50 labeling). Corpus **546 → 571**.
-- Quality gate: backfilled `pattern-temporal.json` gaps; listed pending Wayback dual-archives in `data/source-archive-exceptions.json` (Mac archive backfill owner — not CF-deployed here).
-- Critiquito P1: Tracker fold chrome collapsed; ✓ verified only on Tier A; one compact epistemic banner on Tracker; Home role contrast + Method link.
+- Quality gate: backfilled `pattern-temporal.json` gaps; listed pending Wayback dual-archives in `data/source-archive-exceptions.json` (local archive backfill — not part of the deployed site).
+- Design critique P1: Tracker fold chrome collapsed; ✓ verified only on Tier A; one compact epistemic banner on Tracker; Home role contrast + Method link.

@@ -35,7 +35,7 @@ const kellyFilters = [
 ];
 
 /** Above-the-fold category pills; remainder behind “More filters”. */
-const PRIMARY_CATEGORY_IDS = ['finance', 'ai', 'esg', 'climate'] as const; // Critiquito P1: keep fold short
+const PRIMARY_CATEGORY_IDS = ['finance', 'ai', 'esg', 'climate'] as const; // Design critique P1: keep fold short
 const PRIMARY_NETWORK_IDS = ['all', 'Advocacy networks', 'Research networks', 'State networks', 'Intergovernmental networks', 'Funding & infrastructure'] as const;
 
 type FilterMode = 'category' | 'network';
@@ -156,7 +156,7 @@ export function PolicyTable({ seedQuery }: PolicyTableProps) {
 
   return (
     <div className="space-y-2.5">
-      {/* Sort + mode + CSV — single chrome row (Critiquito: first card above fold) */}
+      {/* Sort + mode + CSV — single chrome row (design critique: first card above fold) */}
       <div className="flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between">
         <div className="flex items-center gap-1.5 shrink-0 flex-wrap">
           <div className="inline-flex items-center p-0.5 rounded-lg border border-ink-800/60 bg-ink-950/40 w-fit mr-1">

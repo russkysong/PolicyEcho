@@ -32,7 +32,7 @@
     --radius-xl: 1.25rem;
     --radius-2xl: 1.5rem;
 
-    /* Critiquito P1: loading skeleton tokens (map to vault palette) */
+    /* Design critique P1: loading skeleton tokens (map to vault palette) */
     --skel-page: var(--vault-base);
     --skel-bone: var(--vault-surface);
     --skel-bone-2: var(--vault-elevated);
@@ -637,7 +637,7 @@
     opacity: 0.6;
   }
 
-  /* ── Critiquito P1: loading skeletons (pulse, not shimmer) ───────────── */
+  /* ── Design critique P1: loading skeletons (pulse, not shimmer) ───────────── */
   .skel {
     background-color: var(--skel-bone);
     border-radius: var(--radius-sm);
